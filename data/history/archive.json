@@ -126,10 +126,10 @@
         "shopName": "ヒツジのいらない枕公式睡眠研究所",
         "shopCode": "33taiyo",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tnhlo.bqr6ue44.g00tnhlo.bqr6v764/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2F33taiyo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F33taiyo%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 7726,
+        "reviewCount": 7729,
         "reviewAverage": 4.52,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/33taiyo/cabinet/campaign/sale_daiichi/261024/hitsuji.jpg?_ex=400x400",
-        "rank": 4,
+        "rank": 1,
         "pointRate": 1,
         "genreId": "205582",
         "availability": 1,
@@ -209,6 +209,11 @@
           "date": "2026-10-25",
           "price": 15800,
           "rank": 4
+        },
+        {
+          "date": "2026-10-26",
+          "price": 15800,
+          "rank": 1
         }
       ]
     },
@@ -342,10 +347,10 @@
         "shopName": "XPRICE楽天市場店",
         "shopCode": "a-price",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.bqr6u5af.g00qn68o.bqr6v156/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fa-price%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 199,
-        "reviewAverage": 4.55,
+        "reviewCount": 201,
+        "reviewAverage": 4.56,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/mailmaga/08814302/12654252/2980000580031.jpg?_ex=400x400",
-        "rank": 4,
+        "rank": 1,
         "pointRate": 2,
         "genreId": "204546",
         "availability": 1,
@@ -374,6 +379,11 @@
           "date": "2026-10-24",
           "price": 41800,
           "rank": 4
+        },
+        {
+          "date": "2026-10-26",
+          "price": 41800,
+          "rank": 1
         }
       ]
     },
@@ -1169,10 +1179,10 @@
         "shopName": "アンカー・ダイレクト楽天市場店",
         "shopCode": "anker",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.bqr6u302.g00rr09o.bqr6v0fe/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fanker%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 4102,
+        "reviewCount": 4103,
         "reviewAverage": 4.46,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202610m3/a1645_sale.jpg?_ex=400x400",
-        "rank": 4,
+        "rank": 8,
         "pointRate": 1,
         "genreId": "564277",
         "availability": 1,
@@ -1221,6 +1231,11 @@
           "date": "2026-10-25",
           "price": 2890,
           "rank": 4
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2890,
+          "rank": 8
         }
       ]
     },
@@ -1234,10 +1249,10 @@
         "shopName": "アンカー・ダイレクト楽天市場店",
         "shopCode": "anker",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.bqr6u302.g00rr09o.bqr6v0fe/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fanker%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 2283,
+        "reviewCount": 2285,
         "reviewAverage": 4.53,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202610m3/a1257_sale.jpg?_ex=400x400",
-        "rank": 5,
+        "rank": 10,
         "pointRate": 1,
         "genreId": "564277",
         "availability": 1,
@@ -1296,6 +1311,11 @@
           "date": "2026-10-25",
           "price": 2890,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2890,
+          "rank": 10
         }
       ]
     },
@@ -1312,7 +1332,7 @@
         "reviewCount": 1373,
         "reviewAverage": 4.57,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202610m3/a1637_sale.jpg?_ex=400x400",
-        "rank": 10,
+        "rank": 3,
         "pointRate": 1,
         "genreId": "564277",
         "availability": 1,
@@ -1341,6 +1361,11 @@
           "date": "2026-10-25",
           "price": 6990,
           "rank": 10
+        },
+        {
+          "date": "2026-10-26",
+          "price": 6990,
+          "rank": 3
         }
       ]
     },
@@ -1499,10 +1524,10 @@
         "shopName": "アンカー・ダイレクト楽天市場店",
         "shopCode": "anker",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.bqr6u302.g00rr09o.bqr6v0fe/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fanker%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 655,
-        "reviewAverage": 4.62,
+        "reviewCount": 657,
+        "reviewAverage": 4.61,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/deal/202610m3/d1202_sale.jpg?_ex=400x400",
-        "rank": 2,
+        "rank": 1,
         "pointRate": 1,
         "genreId": "502835",
         "availability": 1,
@@ -1572,6 +1597,11 @@
           "date": "2026-10-25",
           "price": 4990,
           "rank": 2
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4990,
+          "rank": 1
         }
       ]
     },
@@ -2066,10 +2096,10 @@
         "shopName": "アットネットコンタクト",
         "shopCode": "atnet-cl",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2v8o.bqr6ued2.g00s2v8o.bqr6v20f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fatnet-cl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fatnet-cl%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1212,
+        "reviewCount": 1226,
         "reviewAverage": 4.84,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/atnet-cl/cabinet/rakuraku-pon/k_se_1p96z0_02_h_cp.jpg?_ex=400x400",
-        "rank": 14,
+        "rank": 12,
         "pointRate": 1,
         "genreId": "563999",
         "availability": 1,
@@ -2234,6 +2264,11 @@
           "date": "2026-10-25",
           "price": 8970,
           "rank": 14
+        },
+        {
+          "date": "2026-10-26",
+          "price": 8970,
+          "rank": 12
         }
       ]
     },
@@ -2275,17 +2310,17 @@
     "auc-epsomsalt:10000212": {
       "item": {
         "code": "auc-epsomsalt:10000212",
-        "name": "【公式】国産 化粧品 エプソムソルト 8.8kg 【2.2kg×4袋】 マグネシウム 入浴剤 バスソルト 無香料 計量スプーン付 中身が見える透明パック 1回150g 約58回分 累計レビュー1.2万件 シークリスタルス",
+        "name": "マラソン5倍P【公式】国産 化粧品 エプソムソルト 8.8kg 【2.2kg×4袋】 マグネシウム 入浴剤 バスソルト 無香料 計量スプーン付 中身が見える透明パック 1回150g 約58回分 累計レビュー1.2万件 シークリスタルス",
         "price": 3402,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r4tyo.bqr6u8f9.g00r4tyo.bqr6vce0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-epsomsalt%2F10000212%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "美容と健康のエプソムソルト入浴",
         "shopCode": "auc-epsomsalt",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r4tyo.bqr6u8f9.g00r4tyo.bqr6vce0/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fauc-epsomsalt%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-epsomsalt%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1709,
+        "reviewCount": 1723,
         "reviewAverage": 4.72,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-epsomsalt/cabinet/sma_original/86.jpg?_ex=400x400",
-        "rank": 20,
+        "rank": 19,
         "pointRate": 1,
         "genreId": "205761",
         "availability": 1,
@@ -2299,6 +2334,11 @@
           "date": "2026-10-01",
           "price": 3402,
           "rank": 20
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3402,
+          "rank": 19
         }
       ]
     },
@@ -2991,17 +3031,17 @@
     "babycresco:10000951": {
       "item": {
         "code": "babycresco:10000951",
-        "name": "アロベビー ミルクローション つめかえ用 600ml 選べる個数 【公式】 ベビーローション ALOBABY 送料無料 オーガニック クリーム ボディミルク スキンケア 赤ちゃん 新生児 子供 キッズ 保湿剤 無添加 国産",
-        "price": 7700,
+        "name": "【23日20時よりMAX20%OFF】アロベビー ミルクローション つめかえ用 600ml 選べる個数 【公式】 ベビーローション ALOBABY 送料無料 オーガニック ベビー オイル クリーム ボディミルク スキンケア 赤ちゃん 新生児 子供 キッズ 保湿剤 無添加 国産",
+        "price": 6480,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rxp3o.bqr6u2d9.g00rxp3o.bqr6v326/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabycresco%2Falobaby_35%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "SOLIA SHOP",
         "shopCode": "babycresco",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rxp3o.bqr6u2d9.g00rxp3o.bqr6v326/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fbabycresco%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbabycresco%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 315,
+        "reviewCount": 318,
         "reviewAverage": 4.88,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/babycresco/cabinet/alobaby/milklotion/milklotion_refill/alobaby_35_kaori.jpg?_ex=400x400",
-        "rank": 8,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/babycresco/cabinet/event/event_thu/alobaby_35_max20off.jpg?_ex=400x400",
+        "rank": 11,
         "pointRate": 1,
         "genreId": "205205",
         "availability": 1,
@@ -3060,6 +3100,11 @@
           "date": "2026-10-21",
           "price": 7700,
           "rank": 8
+        },
+        {
+          "date": "2026-10-26",
+          "price": 6480,
+          "rank": 11
         }
       ]
     },
@@ -3173,10 +3218,10 @@
         "shopName": "ベイシア楽天市場店",
         "shopCode": "beisia",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s0vmo.bqr6u46d.g00s0vmo.bqr6v610/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fbeisia%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1046,
+        "reviewCount": 1048,
         "reviewAverage": 4.68,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/09095992/4903351011250.jpg?_ex=400x400",
-        "rank": 16,
+        "rank": 8,
         "pointRate": 1,
         "genreId": "204174",
         "availability": 1,
@@ -3280,6 +3325,11 @@
           "date": "2026-10-25",
           "price": 3190,
           "rank": 16
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3190,
+          "rank": 8
         }
       ]
     },
@@ -3528,10 +3578,10 @@
         "shopName": "ビオルチア　楽天市場店",
         "shopCode": "biolucia",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uj6uo.bqr6uf7e.g00uj6uo.bqr6v6cc/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fbiolucia%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbiolucia%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 4555,
+        "reviewCount": 4574,
         "reviewAverage": 4.45,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/biolucia/cabinet/thumb/thumb_tsudo/thumb_tsu/lca-eye1-pic_1.jpg?_ex=400x400",
-        "rank": 19,
+        "rank": 13,
         "pointRate": 1,
         "genreId": "510003",
         "availability": 1,
@@ -3545,6 +3595,11 @@
           "date": "2026-10-25",
           "price": 3980,
           "rank": 19
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3980,
+          "rank": 13
         }
       ]
     },
@@ -3704,10 +3759,10 @@
         "shopName": "大浜スイーツアカデミー",
         "shopCode": "bokunotamatebakoyafish",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00svnuo.bqr6u4ba.g00svnuo.bqr6v51b/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fbokunotamatebakoyafish%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokunotamatebakoyafish%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 4015,
+        "reviewCount": 4025,
         "reviewAverage": 4.43,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokunotamatebakoyafish/cabinet/event/1024/th_wc2-1024.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 13,
         "pointRate": 1,
         "genreId": "562614",
         "availability": 1,
@@ -3721,6 +3776,11 @@
           "date": "2026-10-25",
           "price": 3998,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3998,
+          "rank": 13
         }
       ]
     },
@@ -4119,7 +4179,7 @@
       "item": {
         "code": "book:21990577",
         "name": "【特典】ファイナルファンタジー レゾナンス　PS5版(【初回封入特典】魔導船＆かけだし騎士の応援パック・かけだし騎士のスタートダッシュパック)",
-        "price": 6703,
+        "price": 6904,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q072o.bqr6ub9e.g00q072o.bqr6v124/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18669722%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "楽天ブックス",
@@ -4128,7 +4188,7 @@
         "reviewCount": 1,
         "reviewAverage": 5,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2171/4988601012171.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 7,
         "pointRate": 1,
         "genreId": "568378",
         "availability": 1,
@@ -4197,6 +4257,11 @@
           "date": "2026-10-25",
           "price": 6703,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 6904,
+          "rank": 7
         }
       ]
     },
@@ -4204,7 +4269,7 @@
       "item": {
         "code": "book:21990578",
         "name": "【特典】ファイナルファンタジー レゾナンス　Switch版(【初回封入特典】魔導船＆かけだし騎士の応援パック・かけだし騎士のスタートダッシュパック)",
-        "price": 7057,
+        "price": 7268,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q072o.bqr6ub9e.g00q072o.bqr6v124/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18669723%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "楽天ブックス",
@@ -4213,7 +4278,7 @@
         "reviewCount": 3,
         "reviewAverage": 5,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2157/4988601012157.jpg?_ex=400x400",
-        "rank": 13,
+        "rank": 6,
         "pointRate": 1,
         "genreId": "566404",
         "availability": 1,
@@ -4272,6 +4337,11 @@
           "date": "2026-10-25",
           "price": 7057,
           "rank": 13
+        },
+        {
+          "date": "2026-10-26",
+          "price": 7268,
+          "rank": 6
         }
       ]
     },
@@ -4543,7 +4613,7 @@
         "reviewCount": 2,
         "reviewAverage": 5,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4922/4902370554922.jpg?_ex=400x400",
-        "rank": 14,
+        "rank": 15,
         "pointRate": 1,
         "genreId": "568774",
         "availability": 1,
@@ -4648,6 +4718,11 @@
           "date": "2026-10-25",
           "price": 7768,
           "rank": 14
+        },
+        {
+          "date": "2026-10-26",
+          "price": 7768,
+          "rank": 15
         }
       ]
     },
@@ -4664,7 +4739,7 @@
         "reviewCount": 0,
         "reviewAverage": 0,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2801/2100015192801.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "568772",
         "availability": 1,
@@ -4723,6 +4798,11 @@
           "date": "2026-10-23",
           "price": 70746,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 70746,
+          "rank": 4
         }
       ]
     },
@@ -4769,7 +4849,7 @@
         "reviewCount": 0,
         "reviewAverage": 0,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5821/4547366855821_1_2.jpg?_ex=400x400",
-        "rank": 12,
+        "rank": 7,
         "pointRate": 1,
         "genreId": "505042",
         "availability": 1,
@@ -4838,6 +4918,11 @@
           "date": "2026-10-24",
           "price": 8299,
           "rank": 12
+        },
+        {
+          "date": "2026-10-26",
+          "price": 8299,
+          "rank": 7
         }
       ]
     },
@@ -4976,10 +5061,10 @@
         "shopName": "浄水器のブリタ公式 楽天市場店",
         "shopCode": "brita",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tbsuo.bqr6ud2e.g00tbsuo.bqr6vd89/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fbrita%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 13549,
+        "reviewCount": 13582,
         "reviewAverage": 4.75,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brita/cabinet/thum/thumb_01/maxtraplus-3-w.jpg?_ex=400x400",
-        "rank": 10,
+        "rank": 6,
         "pointRate": 1,
         "genreId": "212491",
         "availability": 1,
@@ -5023,6 +5108,11 @@
           "date": "2026-10-16",
           "price": 4082,
           "rank": 10
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4082,
+          "rank": 6
         }
       ]
     },
@@ -5036,10 +5126,10 @@
         "shopName": "浄水器のブリタ公式 楽天市場店",
         "shopCode": "brita",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tbsuo.bqr6ud2e.g00tbsuo.bqr6vd89/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fbrita%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 26792,
+        "reviewCount": 26800,
         "reviewAverage": 4.78,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/brita/cabinet/thum/thumb_01/maxtraplus-8.jpg?_ex=400x400",
-        "rank": 2,
+        "rank": 3,
         "pointRate": 1,
         "genreId": "212491",
         "availability": 1,
@@ -5134,6 +5224,11 @@
           "date": "2026-10-25",
           "price": 8630,
           "rank": 2
+        },
+        {
+          "date": "2026-10-26",
+          "price": 8630,
+          "rank": 3
         }
       ]
     },
@@ -5182,10 +5277,10 @@
         "shopName": "calinuts",
         "shopCode": "calinuts",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s4zro.bqr6u5b2.g00s4zro.bqr6v1e6/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fcalinuts%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcalinuts%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 48086,
+        "reviewCount": 48094,
         "reviewAverage": 4.61,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/calinuts/cabinet/item/3mx850g/260928-3mx-main-4.jpg?_ex=400x400",
-        "rank": 1,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "304705",
         "availability": 1,
@@ -5264,6 +5359,11 @@
           "date": "2026-10-25",
           "price": 1640,
           "rank": 1
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1640,
+          "rank": 2
         }
       ]
     },
@@ -5427,6 +5527,36 @@
         }
       ]
     },
+    "cellar:10007821": {
+      "item": {
+        "code": "cellar:10007821",
+        "name": "【1,000円OFF 1本609円 10/27迄】 ワイン ワインセット 51％OFF 赤だけ！特選ワイン12本+2本セット(合計14本) 赤ワイン 赤ワインセット 送料無料 金賞 フランス wine 人気 コスパ 飲み比べ ワイン 244弾 ギフト 誕生日プレゼント 浜運A【ポイント対象外】",
+        "price": 8520,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00pl8ko.bqr6u5bd.g00pl8ko.bqr6v490/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcellar%2Fw68n1s4980%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "ワイン＆ワインセラー　セラー専科",
+        "shopCode": "cellar",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pl8ko.bqr6u5bd.g00pl8ko.bqr6v490/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fcellar%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcellar%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 3525,
+        "reviewAverage": 4.6,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cellar/cabinet/rakuten79/w68n244psale_ima.jpg?_ex=400x400",
+        "rank": 9,
+        "pointRate": 1,
+        "genreId": "567661",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "ビール・洋酒"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 8520,
+          "rank": 9
+        }
+      ]
+    },
     "cellar:10007822": {
       "item": {
         "code": "cellar:10007822",
@@ -5490,7 +5620,7 @@
         "reviewCount": 7971,
         "reviewAverage": 4.75,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cerestshop/cabinet/chocolate/40348-1-2610a.jpg?_ex=400x400",
-        "rank": 5,
+        "rank": 12,
         "pointRate": 1,
         "genreId": "404989",
         "availability": 1,
@@ -5539,6 +5669,11 @@
           "date": "2026-10-25",
           "price": 2890,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2890,
+          "rank": 12
         }
       ]
     },
@@ -5580,17 +5715,17 @@
     "cookware-carote:10000114": {
       "item": {
         "code": "cookware-carote:10000114",
-        "name": "【本日限定価格18点が11680円⇒9180円だけ！】CAROTE カローテ フライパン セット 18点 鍋セット IH対応 PFOA PFOS フリー 取っ手が取れる 卵焼き 鍋セット16点+三徳包丁2点 マーブルコート くっつきにくい 一年保証 ICE CREAM ベージュ（16+2点・エッグパン単品）",
-        "price": 11480,
+        "name": "【本日限定！18点が11680円⇒9180円だけ！】CAROTE カローテ フライパン セット 18点 鍋セット IH対応 PFOA PFOS フリー 取っ手が取れる 卵焼き 鍋セット16点 三徳包丁2点 マーブルコート くっつきにくい 一年保証 ICE CREAM ベージュ（16+2点エッグパン単品）",
+        "price": 3998,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u4hdo.bqr6u78c.g00u4hdo.bqr6vda4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcookware-carote%2Fj05836%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "CAROTEキッチン用品 shop",
         "shopCode": "cookware-carote",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u4hdo.bqr6u78c.g00u4hdo.bqr6vda4/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fcookware-carote%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcookware-carote%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3894,
+        "reviewCount": 3904,
         "reviewAverage": 4.51,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cookware-carote/cabinet/13957793/imgrc0120637298.jpg?_ex=400x400",
-        "rank": 15,
+        "rank": 7,
         "pointRate": 1,
         "genreId": "215927",
         "availability": 1,
@@ -5614,6 +5749,11 @@
           "date": "2026-10-16",
           "price": 11480,
           "rank": 15
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3998,
+          "rank": 7
         }
       ]
     },
@@ -5657,10 +5797,10 @@
         "shopName": "クロックス公式ショップ楽天市場店",
         "shopCode": "crocs",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t35jo.bqr6uf55.g00t35jo.bqr6v64e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fcrocs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcrocs%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 4113,
+        "reviewCount": 4114,
         "reviewAverage": 4.52,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/crocs/cabinet/product/13158907/205089_261024.jpg?_ex=400x400",
-        "rank": 5,
+        "rank": 2,
         "pointRate": 10,
         "genreId": "216136",
         "availability": 1,
@@ -5699,6 +5839,11 @@
           "date": "2026-10-25",
           "price": 4400,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4400,
+          "rank": 2
         }
       ]
     },
@@ -5712,10 +5857,10 @@
         "shopName": "クロックス公式ショップ楽天市場店",
         "shopCode": "crocs",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t35jo.bqr6uf55.g00t35jo.bqr6v64e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fcrocs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcrocs%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3518,
+        "reviewCount": 3520,
         "reviewAverage": 4.55,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/crocs/cabinet/product/13158891/10126_261024.jpg?_ex=400x400",
-        "rank": 13,
+        "rank": 5,
         "pointRate": 10,
         "genreId": "216136",
         "availability": 1,
@@ -5774,6 +5919,11 @@
           "date": "2026-10-25",
           "price": 3850,
           "rank": 13
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3850,
+          "rank": 5
         }
       ]
     },
@@ -6020,17 +6170,17 @@
     "d-fit:10007262": {
       "item": {
         "code": "d-fit:10007262",
-        "name": "【★50％OFF 10/4 20:00-10/9 1:59】歯ブラシ 子供 まとめ買い キャラクター子ども歯ブラシ30本 (トミカ・キティ・ドラえもん・シナモロール・なまえ・スヌーピー・最強王図鑑) (メール便2点まで) 【メール便選択で送料無料】",
-        "price": 2090,
+        "name": "【★50％OFFクーポン 10/24 20:00-10/27 9:59】歯ブラシ 子供 まとめ買い キャラクター子ども歯ブラシ30本 (トミカ・キティ・ドラえもん・シナモロール・なまえ・スヌーピー・最強王図鑑) (メール便2点まで) 【メール便選択で送料無料】",
+        "price": 4180,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r6h3o.bqr6u248.g00r6h3o.bqr6vb1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F03952%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "歯科医院専売品のデンタルフィット",
         "shopCode": "d-fit",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r6h3o.bqr6u248.g00r6h3o.bqr6vb1f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fd-fit%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fd-fit%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 4074,
-        "reviewAverage": 4.77,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1006_p5/kirikae1/03952_sam04.jpg?_ex=400x400",
-        "rank": 12,
+        "reviewCount": 4110,
+        "reviewAverage": 4.76,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/d-fit/cabinet/2026_1022_p5/kirikae1/03952_sam04.jpg?_ex=400x400",
+        "rank": 19,
         "pointRate": 1,
         "genreId": "506385",
         "availability": 1,
@@ -6049,6 +6199,11 @@
           "date": "2026-10-07",
           "price": 2090,
           "rank": 12
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4180,
+          "rank": 19
         }
       ]
     },
@@ -6096,7 +6251,7 @@
       "item": {
         "code": "d-shop1one:10239338",
         "name": "◆最大3000円CP＋P3倍！！10/25◆東芝 レグザ テレビ 40インチ 液晶テレビ 40型 40V型 フルハイビジョン YouTube/Bluetooth対応 40V35N REGZA TOSHIBA【転送不可】",
-        "price": 45718,
+        "price": 45677,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rtgfo.bqr6ub4f.g00rtgfo.bqr6vfa1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-shop1one%2F4580652113427%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "ディーショップワン",
@@ -6105,7 +6260,7 @@
         "reviewCount": 56,
         "reviewAverage": 4.59,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/d-shop1one/cabinet/image09/4580652113427_62.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 16,
         "pointRate": 1,
         "genreId": "563843",
         "availability": 1,
@@ -6119,6 +6274,11 @@
           "date": "2026-10-24",
           "price": 45718,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 45677,
+          "rank": 16
         }
       ]
     },
@@ -6360,14 +6520,14 @@
     "darkangel:10034443": {
       "item": {
         "code": "darkangel:10034443",
-        "name": "74%OFF!【10/24 10時〜24H限定：999円～1,990円！】【楽天一位】パンツ ワイドパンツ レディース 秋 ストレッチ ワイドパンツ ズボン 美脚 ゆったり スウェット 通勤 部屋着 きれいめ 大きいサイズ 体型カバー 選べる丈 ピンタック ダブルウエスト B品がページ内最安",
-        "price": 999,
+        "name": "74%OFF!【特別価格：1,000円～1,999円！】【楽天一位】パンツ ワイドパンツ レディース 秋 ストレッチ ワイドパンツ ズボン 美脚 ゆったり スウェット 通勤 部屋着 きれいめ 大きいサイズ 体型カバー 選べる丈 ピンタック ダブルウエスト B品がページ内最安",
+        "price": 1000,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.bqr6u2ff.g00q8qjo.bqr6v61e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpa2010-2536%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "Dark Angel （ダークエンジェル）",
         "shopCode": "darkangel",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.bqr6u2ff.g00q8qjo.bqr6v61e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdarkangel%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 49490,
+        "reviewCount": 49494,
         "reviewAverage": 4.14,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/10/10-1/2536-main-261015.jpg?_ex=400x400",
         "rank": 1,
@@ -6434,6 +6594,11 @@
           "date": "2026-10-25",
           "price": 999,
           "rank": 1
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1000,
+          "rank": 1
         }
       ]
     },
@@ -6480,17 +6645,17 @@
     "darkangel:10035877": {
       "item": {
         "code": "darkangel:10035877",
-        "name": "47%OFF!【10/16 10時〜24H限定：1,980円〜2,480円！】イージー コクーンパンツ レディース ボトム パンツ カーブパンツ チノパンツ バレルレッグ 通年 フランネル 裏起毛 春 夏 秋 冬 低身長 高身長 ウエストゴム 洗濯可【 イージーコクーンパンツ 】通年生地がページ内最安",
-        "price": 1980,
+        "name": "50%OFF!【10/25 10時〜24H限定：1,890円～2,390円！】イージー コクーンパンツ レディース ボトム パンツ カーブパンツ チノパンツ バレルレッグ 通年 フランネル 裏起毛 春 夏 秋 冬 低身長 高身長 ウエストゴム 洗濯可【 イージーコクーンパンツ 】通年生地がページ内最安",
+        "price": 1890,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.bqr6u2ff.g00q8qjo.bqr6v61e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpa2301-3635%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "Dark Angel （ダークエンジェル）",
         "shopCode": "darkangel",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.bqr6u2ff.g00q8qjo.bqr6v61e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdarkangel%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 5454,
+        "reviewCount": 5510,
         "reviewAverage": 4.27,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/10/10-1/3635-main-261014-1.jpg?_ex=400x400",
-        "rank": 13,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "206440",
         "availability": 1,
@@ -6519,6 +6684,11 @@
           "date": "2026-10-17",
           "price": 1980,
           "rank": 13
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1890,
+          "rank": 2
         }
       ]
     },
@@ -6683,7 +6853,7 @@
         "shopName": "Dark Angel （ダークエンジェル）",
         "shopCode": "darkangel",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.bqr6u2ff.g00q8qjo.bqr6v61e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdarkangel%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 4120,
+        "reviewCount": 4136,
         "reviewAverage": 4.15,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/10/10-1/3843-main-261019-1.jpg?_ex=400x400",
         "rank": 8,
@@ -6765,6 +6935,11 @@
           "date": "2026-10-25",
           "price": 1999,
           "rank": 8
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1999,
+          "rank": 8
         }
       ]
     },
@@ -6836,17 +7011,17 @@
     "darkangel:10038203": {
       "item": {
         "code": "darkangel:10038203",
-        "name": "73%OFF!【期間限定：4,490円→1,200円！】パジャマ レディース 3点セット ルームウェア 2点セット 秋 長袖 ロングパンツ 夏 半袖 長ズボン ショートパンツ 上下セット 部屋着 かわいい 韓国風 ゆったり おしゃれ 総柄 リボン チェリー",
-        "price": 1200,
+        "name": "77%OFF!【10/25 10時〜24H限定：1,000円～1,490円！】パジャマ 裏起毛 元祖裏起毛 レディース ルームウェア 裏起毛ルームウェア 2点セット 秋 冬 長袖 ロングパンツ 半袖 長ズボン ショートパンツ 上下セット 部屋着 かわいい 韓国風 ゆったり 起毛以外がページ内最安",
+        "price": 1000,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.bqr6u2ff.g00q8qjo.bqr6v61e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fst2608-5677%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "Dark Angel （ダークエンジェル）",
         "shopCode": "darkangel",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.bqr6u2ff.g00q8qjo.bqr6v61e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdarkangel%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 126,
+        "reviewCount": 177,
         "reviewAverage": 4.18,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/13830759/5677-main-260904-5.jpg?_ex=400x400",
-        "rank": 18,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/darkangel/cabinet/12863863/10/10-1/5677-main-261016.jpg?_ex=400x400",
+        "rank": 2,
         "pointRate": 1,
         "genreId": "510859",
         "availability": 1,
@@ -6860,6 +7035,11 @@
           "date": "2026-10-14",
           "price": 1200,
           "rank": 18
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1000,
+          "rank": 2
         }
       ]
     },
@@ -6873,10 +7053,10 @@
         "shopName": "ENNICE楽天市場店",
         "shopCode": "dasimon",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00um25o.bqr6u056.g00um25o.bqr6v137/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdasimon%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdasimon%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 11113,
+        "reviewCount": 11132,
         "reviewAverage": 4.45,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dasimon/cabinet/13030354/imgrc0113391712.jpg?_ex=400x400",
-        "rank": 11,
+        "rank": 3,
         "pointRate": 1,
         "genreId": "502835",
         "availability": 1,
@@ -6910,6 +7090,11 @@
           "date": "2026-10-25",
           "price": 2999,
           "rank": 11
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2999,
+          "rank": 3
         }
       ]
     },
@@ -7196,17 +7381,17 @@
     "devirockstore:10031954": {
       "item": {
         "code": "devirockstore:10031954",
-        "name": "【LIMITED SALE 最大6%OFF】【送料無料】【イージーウォッシュ】乾燥機OK えらべるデザイン アソートパンツ 子供服 キッズ 男の子 女の子 吸水速乾 シワになりにくい 乾燥機 UVカット サイドライン スウェットパンツ ロングパンツ 長ズボン ボトムス",
+        "name": "【LIMITED SALE 最大6%OFF】【送料無料】【一部予約】【イージーウォッシュ】乾燥機OK えらべるデザイン アソートパンツ 子供服 キッズ 男の子 女の子 吸水速乾 シワになりにくい 乾燥機 UVカット サイドライン スウェットパンツ ロングパンツ 長ズボン ボトムス",
         "price": 1499,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qnh8o.bqr6ub56.g00qnh8o.bqr6v05d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdevirockstore%2F1ubt19075%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "devirock 楽天市場店",
         "shopCode": "devirockstore",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qnh8o.bqr6ub56.g00qnh8o.bqr6v05d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdevirockstore%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdevirockstore%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 408,
-        "reviewAverage": 4.68,
+        "reviewCount": 486,
+        "reviewAverage": 4.7,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/devirockstore/cabinet/itempage/26aw/1ubt19075/1ubt19075-01n.jpg?_ex=400x400",
-        "rank": 23,
+        "rank": 13,
         "pointRate": 1,
         "genreId": "566095",
         "availability": 1,
@@ -7235,6 +7420,11 @@
           "date": "2026-10-08",
           "price": 1499,
           "rank": 23
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1499,
+          "rank": 13
         }
       ]
     },
@@ -7286,7 +7476,7 @@
         "reviewCount": 112,
         "reviewAverage": 4.78,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/directplus/cabinet/note/omnibook-7-aero/ob7aero-ai516-s-p1.jpg?_ex=400x400",
-        "rank": 2,
+        "rank": 6,
         "pointRate": 1,
         "genreId": "100040",
         "availability": 1,
@@ -7346,6 +7536,11 @@
           "date": "2026-10-25",
           "price": 133900,
           "rank": 2
+        },
+        {
+          "date": "2026-10-26",
+          "price": 133900,
+          "rank": 6
         }
       ]
     },
@@ -7657,17 +7852,17 @@
     "dondon:10001821": {
       "item": {
         "code": "dondon:10001821",
-        "name": "[クーポンで6％OFF] [即日出荷] マットレス 高反発 シングル 三つ折りマットレス 敷布団 敷き布団 三つ折り 高反発マットレス セミダブル ダブル 極厚10cm 3つ折り 消臭 メッシュ生地 ベッドマットレス シングルマットレス セミダブルマットレス",
+        "name": "[クーポンで5％OFF] マットレス 高反発 シングル 三つ折りマットレス 敷布団 敷き布団 三つ折り 高反発マットレス セミダブル ダブル 極厚10cm 3つ折り 消臭 メッシュ生地 ベッドマットレス シングルマットレス セミダブルマットレス",
         "price": 3980,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qqpqo.bqr6u532.g00qqpqo.bqr6vd73/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdondon%2Fmd-004-s%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "モダンデコ",
         "shopCode": "dondon",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qqpqo.bqr6u532.g00qqpqo.bqr6vd73/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdondon%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdondon%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 11782,
+        "reviewCount": 11784,
         "reviewAverage": 4.56,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dondon/cabinet/xlm005_10.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 10,
         "pointRate": 1,
         "genreId": "508183",
         "availability": 1,
@@ -7721,6 +7916,11 @@
           "date": "2026-10-25",
           "price": 3980,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3980,
+          "rank": 10
         }
       ]
     },
@@ -7777,7 +7977,7 @@
         "reviewCount": 6017,
         "reviewAverage": 4.53,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dripcoffee/cabinet/it01/limited/rc_rich/4571621610115_53_10p.jpg?_ex=400x400",
-        "rank": 15,
+        "rank": 12,
         "pointRate": 1,
         "genreId": "201402",
         "availability": 1,
@@ -7851,6 +8051,11 @@
           "date": "2026-10-25",
           "price": 2831,
           "rank": 15
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2831,
+          "rank": 12
         }
       ]
     },
@@ -7864,10 +8069,10 @@
         "shopName": "DRIP COFFEE FACTORY",
         "shopCode": "dripcoffee",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tbhoo.bqr6uedb.g00tbhoo.bqr6v0ea/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdripcoffee%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdripcoffee%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3785,
+        "reviewCount": 3787,
         "reviewAverage": 4.66,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dripcoffee/cabinet/it01/limited/dp_assort/0400003241910_ne10p.jpg?_ex=400x400",
-        "rank": 8,
+        "rank": 10,
         "pointRate": 1,
         "genreId": "506539",
         "availability": 1,
@@ -7901,6 +8106,11 @@
           "date": "2026-10-25",
           "price": 3779,
           "rank": 8
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3779,
+          "rank": 10
         }
       ]
     },
@@ -7954,6 +8164,36 @@
         }
       ]
     },
+    "dyson:10002050": {
+      "item": {
+        "code": "dyson:10002050",
+        "name": "【期間限定42％OFF】 ダイソン Dyson V12 Origin 掃除機 コードレス掃除機 dyson SV49OR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイクロン 軽量 強力 掃除機ダイソン 充電式",
+        "price": 40000,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00s44mo.bqr6u614.g00s44mo.bqr6v844/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F485228-01%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "Dyson公式 楽天市場店",
+        "shopCode": "dyson",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s44mo.bqr6u614.g00s44mo.bqr6v844/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdyson%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdyson%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 30,
+        "reviewAverage": 4.47,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dyson/cabinet/product/12449093/sv49or_sale_em.jpg?_ex=400x400",
+        "rank": 5,
+        "pointRate": 1,
+        "genreId": "565105",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "家電"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 40000,
+          "rank": 5
+        }
+      ]
+    },
     "dyson:10002092": {
       "item": {
         "code": "dyson:10002092",
@@ -7996,6 +8236,36 @@
           "date": "2026-10-13",
           "price": 29900,
           "rank": 9
+        }
+      ]
+    },
+    "dyson:10002132": {
+      "item": {
+        "code": "dyson:10002132",
+        "name": "【同時購入で充電スタンドが実質100円/アウトレットSALE/P10倍】 ダイソン Dyson V12 Detect Slim Fluffy 掃除機 コードレス掃除機 dyson SV46FF2 ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー コードレス サイクロン 軽量 強力",
+        "price": 57900,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00s44mo.bqr6u614.g00s44mo.bqr6v844/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F637631-01%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "Dyson公式 楽天市場店",
+        "shopCode": "dyson",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s44mo.bqr6u614.g00s44mo.bqr6v844/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fdyson%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdyson%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 6,
+        "reviewAverage": 4.5,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dyson/cabinet/product/sv46ff2/sv46ff2_dock_v2.jpg?_ex=400x400",
+        "rank": 11,
+        "pointRate": 10,
+        "genreId": "565105",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "家電"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 57900,
+          "rank": 11
         }
       ]
     },
@@ -8439,10 +8709,10 @@
         "shopName": "アースコンタクト",
         "shopCode": "earth-contact",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rz7bo.bqr6u6e5.g00rz7bo.bqr6vc4b/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fearth-contact%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fearth-contact%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1448,
+        "reviewCount": 1449,
         "reviewAverage": 4.68,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/earth-contact/cabinet/thumbnail_/p10/1doa90-02_750.jpg?_ex=400x400",
-        "rank": 11,
+        "rank": 16,
         "pointRate": 1,
         "genreId": "563999",
         "availability": 1,
@@ -8572,6 +8842,11 @@
           "date": "2026-10-25",
           "price": 14990,
           "rank": 11
+        },
+        {
+          "date": "2026-10-26",
+          "price": 14990,
+          "rank": 16
         }
       ]
     },
@@ -8953,17 +9228,17 @@
     "fuchigami:10000003": {
       "item": {
         "code": "fuchigami:10000003",
-        "name": "【7年産最終SALE！在庫限りの大赤字特価！】 米 10kg 令和7年 熊本県産 ヒノヒカリ ひのひかり 米 10kg 送料無料 白米 10kg 送料無料 お米 10kg 無洗米 送料無料 10キロ こめたつ 備蓄用 非常用 あす楽",
-        "price": 4180,
+        "name": "【令和8年産 新米！クーポンで4880円~】 新米 米 10kg 令和8年 熊本県産 ヒノヒカリ ひのひかり 米 10kg 送料無料 白米 10kg 送料無料 お米 10kg 無洗米 送料無料 10キロ こめたつ 備蓄用 非常用 あす楽",
+        "price": 5180,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rxaro.bqr6u783.g00rxaro.bqr6ve39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuchigami%2F10000003%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "こめたつ",
         "shopCode": "fuchigami",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rxaro.bqr6u783.g00rxaro.bqr6ve39/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Ffuchigami%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffuchigami%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 9434,
+        "reviewCount": 9584,
         "reviewAverage": 4.62,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fuchigami/cabinet/rakurip/kome/hino-saisyu-10.jpg?_ex=400x400",
-        "rank": 18,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fuchigami/cabinet/rakurip/kome/hino_sale_300.jpg?_ex=400x400",
+        "rank": 10,
         "pointRate": 1,
         "genreId": "201184",
         "availability": 1,
@@ -8987,6 +9262,11 @@
           "date": "2026-10-04",
           "price": 4180,
           "rank": 18
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5180,
+          "rank": 10
         }
       ]
     },
@@ -9350,10 +9630,10 @@
         "shopName": "TabiLink",
         "shopCode": "gdstore",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzsto.bqr6u5a2.g00tzsto.bqr6ve4f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fgdstore%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgdstore%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 473,
+        "reviewCount": 476,
         "reviewAverage": 4.66,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gdstore/cabinet/sim/12966809/imgrc0171694742.jpg?_ex=400x400",
-        "rank": 17,
+        "rank": 5,
         "pointRate": 1,
         "genreId": "565012",
         "availability": 1,
@@ -9417,6 +9697,11 @@
           "date": "2026-10-20",
           "price": 1430,
           "rank": 17
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1430,
+          "rank": 5
         }
       ]
     },
@@ -9630,10 +9915,10 @@
         "shopName": "グンゼオンラインショップ",
         "shopCode": "gunze",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00nslko.bqr6ud8e.g00nslko.bqr6vc8e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fgunze%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgunze%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1652,
-        "reviewAverage": 4.5,
+        "reviewCount": 1705,
+        "reviewAverage": 4.49,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gunze/cabinet/item_img/31/31kl2070r/31kl2070r.jpg?_ex=400x400",
-        "rank": 11,
+        "rank": 18,
         "pointRate": 1,
         "genreId": "206712",
         "availability": 1,
@@ -9707,6 +9992,11 @@
           "date": "2026-10-12",
           "price": 1180,
           "rank": 11
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1180,
+          "rank": 18
         }
       ]
     },
@@ -10123,7 +10413,7 @@
         "reviewCount": 209,
         "reviewAverage": 4.82,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hukuya/cabinet/cart-img/item-logo/121381-6a.jpg?_ex=400x400",
-        "rank": 1,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "207865",
         "availability": 1,
@@ -10147,6 +10437,11 @@
           "date": "2026-10-25",
           "price": 11339,
           "rank": 1
+        },
+        {
+          "date": "2026-10-26",
+          "price": 11339,
+          "rank": 2
         }
       ]
     },
@@ -10378,17 +10673,17 @@
     "imokuniya:10000012": {
       "item": {
         "code": "imokuniya:10000012",
-        "name": "【20％OFFで2990円⇒2392円 10/27 9:59まで】 芋國屋 干し芋 訳あり 1kg 国産 無添加 紅はるか 干しいも 切り落とし ダイエット おやつ お菓子 和菓子 さつまいも 送料無料 ギフト スイーツ 茨城県産 N1",
+        "name": "【20％OFFで2990円⇒2392円 無くなり次第終了！】 芋國屋 干し芋 訳あり 1kg 国産 無添加 紅はるか 干しいも 切り落とし ダイエット おやつ お菓子 和菓子 さつまいも 送料無料 ギフト スイーツ 茨城県産 N1",
         "price": 2392,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tzq1o.bqr6ud06.g00tzq1o.bqr6v63b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimokuniya%2F10000012%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "芋國屋",
         "shopCode": "imokuniya",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzq1o.bqr6ud06.g00tzq1o.bqr6v63b/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fimokuniya%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimokuniya%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 37385,
+        "reviewCount": 37406,
         "reviewAverage": 4.56,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/imokuniya/cabinet/event/tb1024/1024_jtb_n1.jpg?_ex=400x400",
-        "rank": 6,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/imokuniya/cabinet/event/14073915/1025_jtb_n1.jpg?_ex=400x400",
+        "rank": 1,
         "pointRate": 1,
         "genreId": "304719",
         "availability": 1,
@@ -10452,23 +10747,28 @@
           "date": "2026-10-25",
           "price": 2392,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2392,
+          "rank": 1
         }
       ]
     },
     "imokuniya:10000295": {
       "item": {
         "code": "imokuniya:10000295",
-        "name": "【10％OFFで1990円⇒1791円 10/9 1:59まで】 芋國屋 たっぷり干し芋 干し芋 訳あり 1kg 大容量 無添加 干しいも 柔らかい 切り落とし ほしいも お菓子 和菓子 さつまいも 送料無料 ギフト スイーツ 焼き干し芋",
+        "name": "【10％OFFで1990円⇒1791円 10/27 9:59まで】 芋國屋 たっぷり干し芋 干し芋 訳あり 1kg 大容量 無添加 干しいも 柔らかい 切り落とし ほしいも お菓子 和菓子 さつまいも 送料無料 ギフト スイーツ 焼き干し芋",
         "price": 1791,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tzq1o.bqr6ud06.g00tzq1o.bqr6v63b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimokuniya%2F10000215%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "芋國屋",
         "shopCode": "imokuniya",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzq1o.bqr6ud06.g00tzq1o.bqr6v63b/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fimokuniya%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimokuniya%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3330,
-        "reviewAverage": 4.43,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/imokuniya/cabinet/08486723/tb3/1004_jtb_tapurri.jpg?_ex=400x400",
-        "rank": 19,
+        "reviewCount": 3345,
+        "reviewAverage": 4.44,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/imokuniya/cabinet/event/tb1024/1024_jtb_tapurri.jpg?_ex=400x400",
+        "rank": 18,
         "pointRate": 1,
         "genreId": "304719",
         "availability": 1,
@@ -10487,6 +10787,11 @@
           "date": "2026-10-07",
           "price": 1791,
           "rank": 19
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1791,
+          "rank": 18
         }
       ]
     },
@@ -10527,6 +10832,36 @@
           "date": "2026-10-19",
           "price": 4700,
           "rank": 4
+        }
+      ]
+    },
+    "insta360-shop2:10000893": {
+      "item": {
+        "code": "insta360-shop2:10000893",
+        "name": "Insta360 Luna Ultra -アクションカメラ 8K高画質 Vlogカメラ 1インチセンサー デュアルLeicaレンズ 着脱式スクリーン 10-bit I-Log 12倍ズーム遠距離撮影 3軸機械式手ブレ補正 ポケットジンバル 小型カメラ 旅行 【ランキング受賞中】",
+        "price": 119800,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u687o.bqr6ua98.g00u687o.bqr6v15a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Finsta360-shop2%2Finsta360-lunaultra%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "Insta360公式ストア 楽天市場店",
+        "shopCode": "insta360-shop2",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u687o.bqr6ua98.g00u687o.bqr6v15a/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Finsta360-shop2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Finsta360-shop2%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 122,
+        "reviewAverage": 4.7,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/insta360-shop2/cabinet/biiino/item/main-image-3/20260920175857_1.jpg?_ex=400x400",
+        "rank": 9,
+        "pointRate": 1,
+        "genreId": "565060",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "TV・オーディオ・カメラ"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 119800,
+          "rank": 9
         }
       ]
     },
@@ -10701,10 +11036,10 @@
         "shopName": "アイリスオーヤマ公式 楽天市場店",
         "shopCode": "irisplaza-r",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.bqr6u391.g00t3zto.bqr6vbb7/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Firisplaza-r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 6253,
+        "reviewCount": 6269,
         "reviewAverage": 4.62,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11073544/13495764/imgrc0123298967.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "201351",
         "availability": 1,
@@ -10824,6 +11159,11 @@
           "date": "2026-10-25",
           "price": 2480,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2480,
+          "rank": 2
         }
       ]
     },
@@ -11098,7 +11438,7 @@
         "shopName": "アイリスオーヤマ公式 楽天市場店",
         "shopCode": "irisplaza-r",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.bqr6u391.g00t3zto.bqr6vbb7/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Firisplaza-r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 9201,
+        "reviewCount": 9218,
         "reviewAverage": 4.71,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/irisplaza-r/cabinet/11073544/13743939/113800_00.jpg?_ex=400x400",
         "rank": 13,
@@ -11194,6 +11534,11 @@
         },
         {
           "date": "2026-10-25",
+          "price": 4980,
+          "rank": 13
+        },
+        {
+          "date": "2026-10-26",
           "price": 4980,
           "rank": 13
         }
@@ -11497,17 +11842,17 @@
     "jcrops:10008581": {
       "item": {
         "code": "jcrops:10008581",
-        "name": "ポイント5倍 10/24(土)20：00から 8年産米70%以上ブレンド きらっとごはん 白米 脱酸素剤入り白米 無洗米 玄米 送料無料 5kg 10kg 15kg 20kg 30kg 60kg 120kg 米 お米 白米 無洗米 玄米 コメ こめ 白米 5kg 白米 10kg 白米 15kg 白米 20kg 白米 30kg 白米 60kg 白米 120kg",
+        "name": "ポイント5倍 10/27(土)9：59まで 8年産米70%以上ブレンド きらっとごはん 白米 脱酸素剤入り白米 無洗米 玄米 送料無料 5kg 10kg 15kg 20kg 30kg 60kg 120kg 米 お米 白米 無洗米 玄米 コメ こめ 白米 5kg 白米 10kg 白米 15kg 白米 20kg 白米 30kg 白米 60kg 白米 120kg",
         "price": 2599,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00plxio.bqr6udb5.g00plxio.bqr6vdb4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcrops%2F4562129938344-2%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "会津CROPS米直販・楽天市場店",
         "shopCode": "jcrops",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plxio.bqr6udb5.g00plxio.bqr6vdb4/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fjcrops%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcrops%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 8849,
+        "reviewCount": 8872,
         "reviewAverage": 4.79,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcrops/cabinet/14-ra.jpg?_ex=400x400",
-        "rank": 14,
+        "rank": 9,
         "pointRate": 5,
         "genreId": "201184",
         "availability": 1,
@@ -11626,6 +11971,11 @@
           "date": "2026-10-25",
           "price": 2599,
           "rank": 14
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2599,
+          "rank": 9
         }
       ]
     },
@@ -12749,6 +13099,36 @@
         }
       ]
     },
+    "kbwine:10028244": {
+      "item": {
+        "code": "kbwine:10028244",
+        "name": "【2,500円OFF!7,238円 → 4,738円!10/26限定】赤ワイン セット ミディアムボディ ワインセット 赤 ワイン ギフト 箱 京橋ワイン 京橋わいん フランス 6本 金賞 ボルドー 上質 飲み比べ ボルドー 送料無料 第303弾 全て 金賞受賞 ボルドー赤ワイン6本セット 飲み比べセット",
+        "price": 4738,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00plfso.bqr6ud3b.g00plfso.bqr6v308/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkbwine%2F1rs-bgs%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "京橋ワイン",
+        "shopCode": "kbwine",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00plfso.bqr6ud3b.g00plfso.bqr6v308/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fkbwine%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkbwine%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 854,
+        "reviewAverage": 4.72,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kbwine/cabinet/sale_ad/bgs-303-2500off.jpg?_ex=400x400",
+        "rank": 1,
+        "pointRate": 1,
+        "genreId": "567661",
+        "availability": 1,
+        "postageFlag": 1
+      },
+      "genres": [
+        "ビール・洋酒"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 4738,
+          "rank": 1
+        }
+      ]
+    },
     "keitai-god:10021768": {
       "item": {
         "code": "keitai-god:10021768",
@@ -13107,18 +13487,18 @@
     "kinokokinoko:10011410": {
       "item": {
         "code": "kinokokinoko:10011410",
-        "name": "ポイント10倍 ソーラーライト 屋外 防水 明るい Eclair（エクレア）Tarte（タルト）【1年保証】〔 ガーデンライト 長時間 庭 埋め込み diy ソーラー 防犯 自動 LED 照明 外構 センサーライト ウッドデッキ テラス おしゃれ 〕",
+        "name": "ソーラーライト 屋外 防水 明るい Eclair（エクレア）Tarte（タルト）【1年保証】〔 ガーデンライト 長時間 庭 埋め込み diy ソーラー 防犯 自動 LED 照明 外構 センサーライト ウッドデッキ テラス おしゃれ 〕",
         "price": 5780,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00qb75o.bqr6u295.g00qb75o.bqr6v8db/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkinokokinoko%2Fso0056%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "HAPPYJOINT（ハッピージョイント）",
         "shopCode": "kinokokinoko",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb75o.bqr6u295.g00qb75o.bqr6v8db/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fkinokokinoko%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkinokokinoko%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3166,
+        "reviewCount": 3170,
         "reviewAverage": 4.71,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kinokokinoko/cabinet/led/led10/so0056_point10.jpg?_ex=400x400",
-        "rank": 2,
-        "pointRate": 10,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kinokokinoko/cabinet/led/led10/so0056_main01.jpg?_ex=400x400",
+        "rank": 8,
+        "pointRate": 1,
         "genreId": "565421",
         "availability": 1,
         "postageFlag": 0
@@ -13141,6 +13521,11 @@
           "date": "2026-10-25",
           "price": 5780,
           "rank": 2
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5780,
+          "rank": 8
         }
       ]
     },
@@ -13268,23 +13653,24 @@
       "item": {
         "code": "kitchenavi:10000408",
         "name": "【マラソン期間中★最大20%OFFクーポン】【公式】VAKUEN 真空保存容器 電動 強力密閉 鮮度長持ち コンテナ タッパー キャニスター BPAフリー 電子レンジ 食洗機 冷凍 耐熱 フードストッカー 野菜 米 調味料 ギフト 韓国製 バクエン",
-        "price": 2780,
+        "price": 2980,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00txego.bqr6u602.g00txego.bqr6vc5d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitchenavi%2F2498-001010%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "KitcheNavi楽天市場店",
         "shopCode": "kitchenavi",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00txego.bqr6u602.g00txego.bqr6vc5d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fkitchenavi%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitchenavi%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 6101,
+        "reviewCount": 6119,
         "reviewAverage": 4.73,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kitchenavi/cabinet/event/vakuen_sale20_2.jpg?_ex=400x400",
-        "rank": 1,
+        "rank": 18,
         "pointRate": 1,
         "genreId": "564982",
         "availability": 1,
         "postageFlag": 0
       },
       "genres": [
-        "キッチン用品・食器・調理器具"
+        "キッチン用品・食器・調理器具",
+        "総合"
       ],
       "points": [
         {
@@ -13321,6 +13707,11 @@
           "date": "2026-10-25",
           "price": 2780,
           "rank": 1
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2980,
+          "rank": 18
         }
       ]
     },
@@ -13328,16 +13719,16 @@
       "item": {
         "code": "kitchenavi:10000414",
         "name": "【マラソン期間中★最大20%OFFクーポン】【公式】【セット販売】VAKUEN 真空保存容器 電動 強力密閉 鮮度長持ち コンテナ タッパー キャニスター BPAフリー 食洗機 冷凍 耐熱 フードストッカー 野菜 米 調味料 ギフト 韓国製 バクエン",
-        "price": 10780,
+        "price": 16980,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00txego.bqr6u602.g00txego.bqr6vc5d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitchenavi%2F2498-001020%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "KitcheNavi楽天市場店",
         "shopCode": "kitchenavi",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00txego.bqr6u602.g00txego.bqr6vc5d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fkitchenavi%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitchenavi%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1864,
-        "reviewAverage": 4.69,
+        "reviewCount": 1881,
+        "reviewAverage": 4.68,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kitchenavi/cabinet/event/vakuen_set_sale20_1.jpg?_ex=400x400",
-        "rank": 5,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "564982",
         "availability": 1,
@@ -13386,6 +13777,11 @@
           "date": "2026-10-25",
           "price": 10780,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 16980,
+          "rank": 2
         }
       ]
     },
@@ -13448,16 +13844,16 @@
       "item": {
         "code": "kobe-beauty-labo:10000074",
         "name": "《公式店》【SALONIA ストレート ヘアアイロン 15mm 24mm 35mm】楽天1位送料無料 1年保証 耐熱ポーチ付き サロニア 人気 おすすめ プレゼント コテ アイロン hk クリスマスプレゼント 女性 slall",
-        "price": 3062,
+        "price": 3828,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r23no.bqr6u422.g00r23no.bqr6v068/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fmain-salo6%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "アンド ハビット",
         "shopCode": "kobe-beauty-labo",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r23no.bqr6u422.g00r23no.bqr6v068/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fkobe-beauty-labo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobe-beauty-labo%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 39108,
+        "reviewCount": 39109,
         "reviewAverage": 4.56,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/1st_thum/main-salo6.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 7,
         "pointRate": 1,
         "genreId": "509412",
         "availability": 1,
@@ -13511,6 +13907,11 @@
           "date": "2026-10-25",
           "price": 3062,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3828,
+          "rank": 7
         }
       ]
     },
@@ -13562,18 +13963,18 @@
     "kobe-beauty-labo:10002775": {
       "item": {
         "code": "kobe-beauty-labo:10002775",
-        "name": "▼ プロテイン 女性 コラテイン collatein コラーゲンプロテイン 女性用 おすすめ コラーゲンペプチド マルチプロテイン ダイエット 置き換え 飲みやすい 美味しい ヨガ ピラティス 鉄 ビタミンC タンパク質10.5g ランキング おすすめ",
+        "name": "≪10%OFFクーポン≫ ▼ プロテイン 女性 コラテイン collatein コラーゲンプロテイン 女性用 おすすめ コラーゲンペプチド マルチプロテイン ダイエット 置き換え 飲みやすい 美味しい ヨガ ピラティス 鉄 ビタミンC タンパク質10.5g ランキング おすすめ",
         "price": 3218,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00r23no.bqr6u422.g00r23no.bqr6v068/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fclt001%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "アンド ハビット",
         "shopCode": "kobe-beauty-labo",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r23no.bqr6u422.g00r23no.bqr6v068/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fkobe-beauty-labo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobe-beauty-labo%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1114,
+        "reviewCount": 1131,
         "reviewAverage": 4.56,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/1st_thum/clt001.jpg?_ex=400x400",
         "rank": 16,
-        "pointRate": 10,
+        "pointRate": 1,
         "genreId": "567615",
         "availability": 1,
         "postageFlag": 0
@@ -13619,6 +14020,11 @@
         },
         {
           "date": "2026-10-21",
+          "price": 3218,
+          "rank": 16
+        },
+        {
+          "date": "2026-10-26",
           "price": 3218,
           "rank": 16
         }
@@ -14471,10 +14877,10 @@
         "shopName": "暮らし健康ネット館",
         "shopCode": "kurashikenkou",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.bqr6u825.g00qhoao.bqr6v6e8/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fkurashikenkou%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 7219,
+        "reviewCount": 7234,
         "reviewAverage": 4.74,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/11663202/13368735/imgrc0105764902.jpg?_ex=400x400",
-        "rank": 11,
+        "rank": 6,
         "pointRate": 1,
         "genreId": "567848",
         "availability": 1,
@@ -14559,6 +14965,11 @@
           "date": "2026-10-25",
           "price": 1280,
           "rank": 11
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1280,
+          "rank": 6
         }
       ]
     },
@@ -14987,6 +15398,36 @@
         }
       ]
     },
+    "ledled:10006315": {
+      "item": {
+        "code": "ledled:10006315",
+        "name": "【送料無料】 アルマン ド ブリニャック ブリュット ゴールド 箱入り 750mlシャンパン シャンパーニュ フランス アルマンド ゴールド アルマン・ド・ブリニャック 【6本まで1梱包】",
+        "price": 39900,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00q8iso.bqr6uabe.g00q8iso.bqr6v1d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fledled%2Farmnd-brt-gold%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "酒類の総合専門店　フェリシティー",
+        "shopCode": "ledled",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q8iso.bqr6uabe.g00q8iso.bqr6v1d4/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fledled%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fledled%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 99,
+        "reviewAverage": 4.83,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ledled/cabinet/img041/armnd-brt-gold_s.jpg?_ex=400x400",
+        "rank": 10,
+        "pointRate": 1,
+        "genreId": "563342",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "ビール・洋酒"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 39900,
+          "rank": 10
+        }
+      ]
+    },
     "lens-1:10002142": {
       "item": {
         "code": "lens-1:10002142",
@@ -14997,10 +15438,10 @@
         "shopName": "レンズワン楽天市場店",
         "shopCode": "lens-1",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00szm9o.bqr6u24d.g00szm9o.bqr6v953/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Flens-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flens-1%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 6781,
+        "reviewCount": 6783,
         "reviewAverage": 4.78,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lens-1/cabinet/product_detail_2/11658554/1pureup96p_02_pt10.jpg?_ex=400x400",
-        "rank": 15,
+        "rank": 17,
         "pointRate": 1,
         "genreId": "563999",
         "availability": 1,
@@ -15110,6 +15551,11 @@
           "date": "2026-10-24",
           "price": 9170,
           "rank": 15
+        },
+        {
+          "date": "2026-10-26",
+          "price": 9170,
+          "rank": 17
         }
       ]
     },
@@ -15123,10 +15569,10 @@
         "shopName": "コンタクト通販　レンズフリー",
         "shopCode": "lensfree",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s2zro.bqr6uab6.g00s2zro.bqr6v1b8/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Flensfree%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flensfree%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 2001,
+        "reviewCount": 2004,
         "reviewAverage": 4.78,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lensfree/cabinet/product/event/point/imgrc0124652087.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 13,
         "pointRate": 1,
         "genreId": "563999",
         "availability": 1,
@@ -15191,6 +15637,11 @@
           "date": "2026-10-25",
           "price": 5705,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5705,
+          "rank": 13
         }
       ]
     },
@@ -15412,7 +15863,7 @@
         "reviewCount": 733,
         "reviewAverage": 4.53,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lensrewards/cabinet/item/jj/1davdm/1davdm-02p.jpg?_ex=400x400",
-        "rank": 13,
+        "rank": 18,
         "pointRate": 1,
         "genreId": "408099",
         "availability": 1,
@@ -15582,6 +16033,11 @@
           "date": "2026-10-25",
           "price": 5810,
           "rank": 13
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5810,
+          "rank": 18
         }
       ]
     },
@@ -15733,18 +16189,18 @@
     "libertylife:10000639": {
       "item": {
         "code": "libertylife:10000639",
-        "name": "【大特価★20％OFF 楽天限定セール中】 ソイプロテイン 1kg プロテイン 人工甘味料が気になる方 女性用 ダイエット プロテインダイエット 女性 置き換えダイエット 置き換え 無添加 たんぱく質 低糖質 低脂質 国内製造 満腹感 大豆 (OgarMade) オーガーメイド",
-        "price": 3280,
+        "name": "【大特価★30％OFF マラソン中】 ソイプロテイン 1kg プロテイン 人工甘味料が気になる方 女性用 ダイエット プロテインダイエット 女性 置き換えダイエット 置き換え 無添加 たんぱく質 低糖質 低脂質 国内製造 満腹感 大豆 (OgarMade) オーガーメイド",
+        "price": 2860,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tm6bo.bqr6u081.g00tm6bo.bqr6vc4b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibertylife%2F211217-3%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "SAIJIRUSHI公式 楽天市場店",
         "shopCode": "libertylife",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tm6bo.bqr6u081.g00tm6bo.bqr6vc4b/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Flibertylife%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flibertylife%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 11947,
+        "reviewCount": 12030,
         "reviewAverage": 4.31,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/libertylife/cabinet/sale/tujou/o_soy_1kg_fl.jpg?_ex=400x400",
-        "rank": 20,
-        "pointRate": 6,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/libertylife/cabinet/sale/marason/o_soy_1kg_fl.jpg?_ex=400x400",
+        "rank": 14,
+        "pointRate": 1,
         "genreId": "567616",
         "availability": 1,
         "postageFlag": 0
@@ -15772,6 +16228,11 @@
           "date": "2026-10-11",
           "price": 3280,
           "rank": 20
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2860,
+          "rank": 14
         }
       ]
     },
@@ -15823,14 +16284,14 @@
     "lifedrinkcompany:10000004": {
       "item": {
         "code": "lifedrinkcompany:10000004",
-        "name": "【10/25新規限定！25％OFFクーポン】炭酸水 500ml 24本 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム ラベルレス 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK　ZAO SODA",
+        "name": "【200円OFFクーポンあり※10/27 10:59まで】炭酸水 500ml 24本 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム ラベルレス 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK　ZAO SODA",
         "price": 1429,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.bqr6ud6e.g00tkn4o.bqr6v82d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fzaosoda-500%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "LIFEDRINKオンラインストア",
         "shopCode": "lifedrinkcompany",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.bqr6ud6e.g00tkn4o.bqr6v82d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Flifedrinkcompany%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 52906,
+        "reviewCount": 52921,
         "reviewAverage": 4.68,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14039478/peach24_1024.jpg?_ex=400x400",
         "rank": 3,
@@ -15946,6 +16407,11 @@
         },
         {
           "date": "2026-10-25",
+          "price": 1429,
+          "rank": 3
+        },
+        {
+          "date": "2026-10-26",
           "price": 1429,
           "rank": 3
         }
@@ -16069,7 +16535,7 @@
     "lifedrinkcompany:10000013": {
       "item": {
         "code": "lifedrinkcompany:10000013",
-        "name": "【10/25限定！店内全品10％OFFクーポン】国産ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml×24本 送料無料※一部地域除く ライフドリンクカンパニー LIFEDRINK 水 ラベルレス 天然水 飲料水 軟水 備蓄水 非常用（※採水地指定不可）",
+        "name": "【SALE1,150円※10/27 10:59まで】国産ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml×24本 送料無料※一部地域除く ライフドリンクカンパニー LIFEDRINK 水 ラベルレス 天然水 飲料水 軟水 備蓄水 非常用（※採水地指定不可）",
         "price": 1150,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.bqr6ud6e.g00tkn4o.bqr6v82d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fayamizu-500%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
@@ -16079,7 +16545,7 @@
         "reviewCount": 3723,
         "reviewAverage": 4.72,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14039478/mizu24_1024.jpg?_ex=400x400",
-        "rank": 17,
+        "rank": 14,
         "pointRate": 1,
         "genreId": "201351",
         "availability": 1,
@@ -16153,23 +16619,28 @@
           "date": "2026-10-25",
           "price": 1150,
           "rank": 17
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1150,
+          "rank": 14
         }
       ]
     },
     "lifedrinkcompany:10000014": {
       "item": {
         "code": "lifedrinkcompany:10000014",
-        "name": "【10/25限定！店内全品10％OFFクーポン】水 ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml 48本 送料無料※一部地域除く ペットボトル ラベルレス ライフドリンクカンパニー LIFEDRINK 国産 天然水 軟水 備蓄水 非常用 (※採水地指定不可）",
+        "name": "【SALE2,270円※10/27 10:59まで】水 ミネラルウォーター 彩水-あやみず- やさしい軟水 500ml 48本 送料無料※一部地域除く ペットボトル ラベルレス ライフドリンクカンパニー LIFEDRINK 国産 天然水 軟水 備蓄水 非常用 (※採水地指定不可）",
         "price": 2270,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.bqr6ud6e.g00tkn4o.bqr6v82d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fayamizu-500-48%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "LIFEDRINKオンラインストア",
         "shopCode": "lifedrinkcompany",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.bqr6ud6e.g00tkn4o.bqr6v82d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Flifedrinkcompany%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3988,
+        "reviewCount": 3993,
         "reviewAverage": 4.68,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14039478/mizu48_1024.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "201351",
         "availability": 1,
@@ -16299,23 +16770,28 @@
           "date": "2026-10-25",
           "price": 2270,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2270,
+          "rank": 4
         }
       ]
     },
     "lifedrinkcompany:10000022": {
       "item": {
         "code": "lifedrinkcompany:10000022",
-        "name": "【10/25限定！店内全品10％OFFクーポン】炭酸水 500ml 48本 (24本×2ケース) 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK ZAO SODA",
+        "name": "【SALE2,370円〜※10/27 10:59まで】炭酸水 500ml 48本 (24本×2ケース) 送料無料※一部地域除く 強炭酸 炭酸 無糖 OZA SODA プレーン レモン ピンクグレープフルーツ ライム 割り材 箱買い まとめ買い ライフドリンクカンパニー LIFEDRINK ZAO SODA",
         "price": 2370,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.bqr6ud6e.g00tkn4o.bqr6v82d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fzaosoda-500-48%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "LIFEDRINKオンラインストア",
         "shopCode": "lifedrinkcompany",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.bqr6ud6e.g00tkn4o.bqr6v82d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Flifedrinkcompany%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 18151,
+        "reviewCount": 18170,
         "reviewAverage": 4.66,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/08451052/14039478/peach48_1024.jpg?_ex=400x400",
-        "rank": 2,
+        "rank": 9,
         "pointRate": 1,
         "genreId": "506536",
         "availability": 1,
@@ -16450,6 +16926,11 @@
           "date": "2026-10-25",
           "price": 2370,
           "rank": 2
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2370,
+          "rank": 9
         }
       ]
     },
@@ -16991,17 +17472,17 @@
     "liquor-boss:10004486": {
       "item": {
         "code": "liquor-boss:10004486",
-        "name": "【最強配送】【送料無料】宝 焼酎ハイボール レモン 500ml×2ケース/48本【一部地域送料無料対象外】",
+        "name": "10/24 20:00〜10/27 9:59までP2倍 【ポイント20倍 モバイルユーザー限定】【最強配送】【送料無料】宝 焼酎ハイボール レモン 500ml×2ケース/48本【一部地域送料無料対象外】 ssyn",
         "price": 8792,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rryxo.bqr6u1da.g00rryxo.bqr6vc75/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F6078c2%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "リカーBOSS 楽天市場店",
         "shopCode": "liquor-boss",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryxo.bqr6u1da.g00rryxo.bqr6vc75/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fliquor-boss%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 812,
+        "reviewCount": 813,
         "reviewAverage": 4.86,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/03382778/231214/6078c2.jpg?_ex=400x400",
-        "rank": 5,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/261019_2/6078c2.jpg?_ex=400x400",
+        "rank": 7,
         "pointRate": 2,
         "genreId": "565952",
         "availability": 1,
@@ -17020,23 +17501,28 @@
           "date": "2026-10-20",
           "price": 8792,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 8792,
+          "rank": 7
         }
       ]
     },
     "liquor-boss:10004790": {
       "item": {
         "code": "liquor-boss:10004790",
-        "name": "【最強配送】【送料無料】霧島酒造 本格芋焼酎 黒霧島 25度 パック 1800ml 1.8L×1ケース/6本【一部地域送料無料対象外】",
+        "name": "10/24 20:00〜10/27 9:59までP3倍 【最強配送】【送料無料】霧島酒造 本格芋焼酎 黒霧島 25度 パック 1800ml 1.8L×1ケース/6本【一部地域送料無料対象外】 ssyn",
         "price": 11493,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rryxo.bqr6u1da.g00rryxo.bqr6vc75/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F690%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "リカーBOSS 楽天市場店",
         "shopCode": "liquor-boss",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rryxo.bqr6u1da.g00rryxo.bqr6vc75/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fliquor-boss%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 264,
+        "reviewCount": 265,
         "reviewAverage": 4.81,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/03382778/10377007/690bc6.jpg?_ex=400x400",
-        "rank": 4,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-boss/cabinet/261019_2/690bc6.jpg?_ex=400x400",
+        "rank": 1,
         "pointRate": 3,
         "genreId": "207865",
         "availability": 1,
@@ -17065,6 +17551,11 @@
           "date": "2026-10-15",
           "price": 11493,
           "rank": 4
+        },
+        {
+          "date": "2026-10-26",
+          "price": 11493,
+          "rank": 1
         }
       ]
     },
@@ -17145,6 +17636,36 @@
           "date": "2026-10-04",
           "price": 2832,
           "rank": 27
+        }
+      ]
+    },
+    "liquor-stand:10000018": {
+      "item": {
+        "code": "liquor-stand:10000018",
+        "name": "アルマン ド ブリニャック ドゥミセック レッド パープル 並行輸入品 ベルベットバッグ付 750ml アルマンド",
+        "price": 55800,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00ulf3o.bqr6u405.g00ulf3o.bqr6vfb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-stand%2Fr1104004%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "洋酒専門館Liquor Stand",
+        "shopCode": "liquor-stand",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ulf3o.bqr6u405.g00ulf3o.bqr6vfb6/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fliquor-stand%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-stand%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 0,
+        "reviewAverage": 0,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/liquor-stand/cabinet/10979372/10979374/10985076/imgrc0104314910.jpg?_ex=400x400",
+        "rank": 19,
+        "pointRate": 1,
+        "genreId": "563342",
+        "availability": 1,
+        "postageFlag": 1
+      },
+      "genres": [
+        "ビール・洋酒"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 55800,
+          "rank": 19
         }
       ]
     },
@@ -17278,10 +17799,10 @@
         "shopName": "カーポートマルゼン 楽天市場店",
         "shopCode": "maluzen",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pxqlo.bqr6u11a.g00pxqlo.bqr6vb56/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fmaluzen%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaluzen%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 137,
+        "reviewCount": 138,
         "reviewAverage": 4.34,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/maluzen/cabinet/08932697/imgrc0081189218.jpg?_ex=400x400",
-        "rank": 19,
+        "rank": 8,
         "pointRate": 1,
         "genreId": "553290",
         "availability": 1,
@@ -17310,6 +17831,11 @@
           "date": "2026-10-17",
           "price": 2310,
           "rank": 19
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2310,
+          "rank": 8
         }
       ]
     },
@@ -17523,6 +18049,36 @@
         }
       ]
     },
+    "marketjapan:10002222": {
+      "item": {
+        "code": "marketjapan:10002222",
+        "name": "【先着50名限定 2.000円OFFクーポン配布中】 【1番人気・満足度97％】ランニングパット ルームランナー MAX12km/h アプリ連携 kinomap zwift ランニングマシン ウォーキングマシン ランニングマシーン トレッドミル ルームランナ ランニングましーん家庭用 静音",
+        "price": 19800,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00sc6qo.bqr6u91f.g00sc6qo.bqr6vf74/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarketjapan%2Fbw-wkm01%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "YouTen -楽天市場店-",
+        "shopCode": "marketjapan",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sc6qo.bqr6u91f.g00sc6qo.bqr6vf74/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fmarketjapan%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarketjapan%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 1883,
+        "reviewAverage": 4.46,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marketjapan/cabinet/13807444/bw-wkm_thumba.jpg?_ex=400x400",
+        "rank": 4,
+        "pointRate": 1,
+        "genreId": "205052",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "スポーツ・アウトドア"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 19800,
+          "rank": 4
+        }
+      ]
+    },
     "marukichi-kayano:10000017": {
       "item": {
         "code": "marukichi-kayano:10000017",
@@ -17616,17 +18172,17 @@
     "matsuya:10000095": {
       "item": {
         "code": "matsuya:10000095",
-        "name": "S 【300円OFFクーポンで1食200円~！衝撃の最大58％OFF！】 牛めしの具 プレミアム仕様 120g 選択制 大容量リピ確定BOX 松屋 公式 牛めし 牛丼の具 牛肉 肉 まつや 牛丼 食品 業務用 お弁当 非常食 セール 半額 ＜松屋60周年＞",
-        "price": 3280,
+        "name": "S【27日まで限定！最大59%OFF！1食194円〜】牛めしの具 プレミアム仕様 120g 選択制 大容量リピ確定BOX 松屋 公式 牛めし 牛丼の具 牛肉 肉 まつや 牛丼 食品 冷凍食品 送料無料 非常食 セール 半額",
+        "price": 2790,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00pwdgo.bqr6u89f.g00pwdgo.bqr6v10a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuya%2Fus30-1%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "松屋フーズ",
         "shopCode": "matsuya",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pwdgo.bqr6u89f.g00pwdgo.bqr6v10a/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fmatsuya%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsuya%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1892,
+        "reviewCount": 1914,
         "reviewAverage": 4.63,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/matsuya/cabinet/13862562/13892493/13892495/2609mt_sale_thm_300.jpg?_ex=400x400",
-        "rank": 17,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/matsuya/cabinet/wakama/14028966/14067157/2610mt_sale_thm_tujo.jpg?_ex=400x400",
+        "rank": 12,
         "pointRate": 1,
         "genreId": "566683",
         "availability": 1,
@@ -17645,6 +18201,11 @@
           "date": "2026-09-23",
           "price": 3280,
           "rank": 17
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2790,
+          "rank": 12
         }
       ]
     },
@@ -17767,16 +18328,16 @@
       "item": {
         "code": "ministop-netshop-bev:10001659",
         "name": "サントリー 伊右衛門 特茶 (特定保健用食品) 500ml×40本+お試し品8本 計48本（2ケース） (送料無料 、一部地域は除く)",
-        "price": 7278,
+        "price": 7170,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00um7bo.bqr6uef0.g00um7bo.bqr6v4d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fministop-netshop-bev%2F662039-02%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "ミニストップネットショップ飲料店",
         "shopCode": "ministop-netshop-bev",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00um7bo.bqr6uef0.g00um7bo.bqr6v4d6/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fministop-netshop-bev%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fministop-netshop-bev%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 17,
-        "reviewAverage": 4.29,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ministop-netshop-bev/cabinet/12905453/662039-02_2608.jpg?_ex=400x400",
-        "rank": 16,
+        "reviewCount": 20,
+        "reviewAverage": 4.35,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ministop-netshop-bev/cabinet/12905453/662039-02_v2.jpg?_ex=400x400",
+        "rank": 18,
         "pointRate": 1,
         "genreId": "567848",
         "availability": 1,
@@ -17800,6 +18361,11 @@
           "date": "2026-10-18",
           "price": 7278,
           "rank": 16
+        },
+        {
+          "date": "2026-10-26",
+          "price": 7170,
+          "rank": 18
         }
       ]
     },
@@ -18037,16 +18603,16 @@
       "item": {
         "code": "mycosmeticbox:10000390",
         "name": "【数量限定最安値挑戦価格・なくなり次第終了】【1年保証付】キヌージョ ストレートアイロン Kinujo ストレートアイロン KINUJO LM225 ヘアアイロン 絹女ヘアアイロン ミニアイロン（ホワイト） 海外対応ストレートアイロン プロストレートアイロン",
-        "price": 9350,
+        "price": 9380,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9wao.bqr6uc92.g00u9wao.bqr6v3e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmycosmeticbox%2Fwrinkle%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "MyCosmeticBox",
         "shopCode": "mycosmeticbox",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u9wao.bqr6uc92.g00u9wao.bqr6v3e2/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fmycosmeticbox%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmycosmeticbox%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 422,
+        "reviewCount": 423,
         "reviewAverage": 4.65,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mycosmeticbox/cabinet/11105451/straght-top4.jpg?_ex=400x400",
-        "rank": 3,
+        "rank": 8,
         "pointRate": 1,
         "genreId": "509412",
         "availability": 1,
@@ -18090,6 +18656,11 @@
           "date": "2026-10-23",
           "price": 9350,
           "rank": 3
+        },
+        {
+          "date": "2026-10-26",
+          "price": 9380,
+          "rank": 8
         }
       ]
     },
@@ -18233,10 +18804,10 @@
         "shopName": "Nature In",
         "shopCode": "naturein-store",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ue6ko.bqr6ueac.g00ue6ko.bqr6v3f3/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnaturein-store%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaturein-store%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3923,
+        "reviewCount": 3937,
         "reviewAverage": 4.59,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/naturein-store/cabinet/naturein/11440523/imgrc0097236591.jpg?_ex=400x400",
-        "rank": 15,
+        "rank": 7,
         "pointRate": 1,
         "genreId": "208196",
         "availability": 1,
@@ -18265,6 +18836,11 @@
           "date": "2026-10-25",
           "price": 2490,
           "rank": 15
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2490,
+          "rank": 7
         }
       ]
     },
@@ -18479,7 +19055,7 @@
         "shopName": "楽天24 ベビー館",
         "shopCode": "netbaby",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.bqr6u68c.g00pzd4o.bqr6v68f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnetbaby%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 7085,
+        "reviewCount": 7098,
         "reviewAverage": 4.67,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/196/404196.jpg?_ex=400x400",
         "rank": 4,
@@ -18582,6 +19158,11 @@
           "date": "2026-10-25",
           "price": 4755,
           "rank": 4
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4755,
+          "rank": 4
         }
       ]
     },
@@ -18595,10 +19176,10 @@
         "shopName": "楽天24 ベビー館",
         "shopCode": "netbaby",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.bqr6u68c.g00pzd4o.bqr6v68f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnetbaby%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 8866,
+        "reviewCount": 8870,
         "reviewAverage": 4.79,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/272/404272.jpg?_ex=400x400",
-        "rank": 5,
+        "rank": 6,
         "pointRate": 1,
         "genreId": "205198",
         "availability": 1,
@@ -18713,6 +19294,11 @@
           "date": "2026-10-25",
           "price": 5721,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5721,
+          "rank": 6
         }
       ]
     },
@@ -18726,10 +19312,10 @@
         "shopName": "楽天24 ベビー館",
         "shopCode": "netbaby",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.bqr6u68c.g00pzd4o.bqr6v68f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnetbaby%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 9155,
+        "reviewCount": 9164,
         "reviewAverage": 4.82,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/313/404313.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 3,
         "pointRate": 1,
         "genreId": "205198",
         "availability": 1,
@@ -18854,6 +19440,11 @@
           "date": "2026-10-25",
           "price": 4950,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4950,
+          "rank": 3
         }
       ]
     },
@@ -18867,10 +19458,10 @@
         "shopName": "楽天24 ベビー館",
         "shopCode": "netbaby",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.bqr6u68c.g00pzd4o.bqr6v68f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnetbaby%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 4103,
+        "reviewCount": 4107,
         "reviewAverage": 4.83,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/758/404758.jpg?_ex=400x400",
-        "rank": 13,
+        "rank": 5,
         "pointRate": 1,
         "genreId": "205198",
         "availability": 1,
@@ -18975,6 +19566,11 @@
           "date": "2026-10-25",
           "price": 6460,
           "rank": 13
+        },
+        {
+          "date": "2026-10-26",
+          "price": 6460,
+          "rank": 5
         }
       ]
     },
@@ -19017,16 +19613,16 @@
       "item": {
         "code": "netbaby:10052157",
         "name": "明治ほほえみ(2缶入×2セット(1缶780g))【明治ほほえみ】",
-        "price": 11660,
+        "price": 11980,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.bqr6u68c.g00pzd4o.bqr6v68f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F626945%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "楽天24 ベビー館",
         "shopCode": "netbaby",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.bqr6u68c.g00pzd4o.bqr6v68f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnetbaby%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 45,
-        "reviewAverage": 4.64,
+        "reviewCount": 54,
+        "reviewAverage": 4.69,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/945/626945.jpg?_ex=400x400",
-        "rank": 20,
+        "rank": 9,
         "pointRate": 1,
         "genreId": "401171",
         "availability": 1,
@@ -19045,6 +19641,11 @@
           "date": "2026-09-21",
           "price": 11660,
           "rank": 20
+        },
+        {
+          "date": "2026-10-26",
+          "price": 11980,
+          "rank": 9
         }
       ]
     },
@@ -19458,6 +20059,36 @@
         }
       ]
     },
+    "nicosuma-store:10000600": {
+      "item": {
+        "code": "nicosuma-store:10000600",
+        "name": "純正バッテリー100%｜90%【中古】iPhone 16 128GB 256GB 512GB A3286 スマホ スマートフォン 本体 SIMフリー ブラック ティール ピンク ウルトラマリン docomo au softbank 美品 にこスマ認定整備済み品(リファービッシュ 整備済品) 白ロム",
+        "price": 117800,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u6p5o.bqr6u610.g00u6p5o.bqr6v881/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicosuma-store%2Fiphone16-battery100%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "にこスマ",
+        "shopCode": "nicosuma-store",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u6p5o.bqr6u610.g00u6p5o.bqr6v881/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnicosuma-store%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicosuma-store%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 117,
+        "reviewAverage": 4.72,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nicosuma-store/cabinet/08934800/11201670/12347637/iphone16.jpg?_ex=400x400",
+        "rank": 12,
+        "pointRate": 1,
+        "genreId": "560202",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "スマートフォン・タブレット"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 117800,
+          "rank": 12
+        }
+      ]
+    },
     "nike-official:10016876": {
       "item": {
         "code": "nike-official:10016876",
@@ -19503,10 +20134,10 @@
         "shopName": "日本新薬ヘルスケア　楽天市場店",
         "shopCode": "nippon-shinyaku-shop",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sqm7o.bqr6uf3e.g00sqm7o.bqr6v721/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnippon-shinyaku-shop%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnippon-shinyaku-shop%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 12867,
+        "reviewCount": 12869,
         "reviewAverage": 4.64,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nippon-shinyaku-shop/cabinet/cf/12340474/4510e_260917.jpg?_ex=400x400",
-        "rank": 17,
+        "rank": 5,
         "pointRate": 1,
         "genreId": "567617",
         "availability": 1,
@@ -19550,6 +20181,11 @@
           "date": "2026-10-25",
           "price": 5301,
           "rank": 17
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5301,
+          "rank": 5
         }
       ]
     },
@@ -19650,6 +20286,36 @@
           "date": "2026-10-03",
           "price": 29180,
           "rank": 15
+        }
+      ]
+    },
+    "nipponlink:10000017": {
+      "item": {
+        "code": "nipponlink:10000017",
+        "name": "＼即納／新品　9種セット　ポケモンカードゲーム MEGA 30th CELEBRATION カードセット 全9種 コンプリートセット　/30周年 セレブレーション　ポケカ　トレカ",
+        "price": 22500,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uxcwo.bqr6ue2d.g00uxcwo.bqr6vfbd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnipponlink%2Fnipponlink11%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "NIPPONLINK SHOP楽天市場店",
+        "shopCode": "nipponlink",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uxcwo.bqr6ue2d.g00uxcwo.bqr6vfbd/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnipponlink%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnipponlink%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 0,
+        "reviewAverage": 0,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nipponlink/cabinet/13973311/001.jpg?_ex=400x400",
+        "rank": 10,
+        "pointRate": 1,
+        "genreId": "207659",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "おもちゃ"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 22500,
+          "rank": 10
         }
       ]
     },
@@ -19808,7 +20474,7 @@
         "shopName": "NUT HYOUGO 商店",
         "shopCode": "nuthyougo",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00trtso.bqr6u9a3.g00trtso.bqr6v493/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fnuthyougo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnuthyougo%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 2595,
+        "reviewCount": 2611,
         "reviewAverage": 4.55,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nuthyougo/cabinet/item610.jpg?_ex=400x400",
         "rank": 4,
@@ -19903,6 +20569,11 @@
         },
         {
           "date": "2026-10-25",
+          "price": 1899,
+          "rank": 4
+        },
+        {
+          "date": "2026-10-26",
           "price": 1899,
           "rank": 4
         }
@@ -20523,10 +21194,10 @@
         "shopName": "OoBLE（オーブル） 楽天市場店",
         "shopCode": "ooble",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uscdo.bqr6ue2d.g00uscdo.bqr6v74b/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fooble%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fooble%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 1148,
+        "reviewCount": 1153,
         "reviewAverage": 4.59,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ooble/cabinet/item/thum/m_thum.jpg?_ex=400x400",
-        "rank": 2,
+        "rank": 3,
         "pointRate": 5,
         "genreId": "401504",
         "availability": 1,
@@ -20590,6 +21261,11 @@
           "date": "2026-10-25",
           "price": 18700,
           "rank": 2
+        },
+        {
+          "date": "2026-10-26",
+          "price": 18700,
+          "rank": 3
         }
       ]
     },
@@ -20673,10 +21349,10 @@
         "shopName": "オーブ・テック　楽天市場店",
         "shopCode": "orbtech",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tebzo.bqr6uac5.g00tebzo.bqr6ve4a/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Forbtech%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Forbtech%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 64,
-        "reviewAverage": 4.55,
+        "reviewCount": 81,
+        "reviewAverage": 4.4,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/orbtech/cabinet/biiino/item/main-image-2/20240918141731_1.jpg?_ex=400x400",
-        "rank": 17,
+        "rank": 12,
         "pointRate": 1,
         "genreId": "216027",
         "availability": 1,
@@ -20705,6 +21381,11 @@
           "date": "2026-10-15",
           "price": 1590,
           "rank": 17
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1590,
+          "rank": 12
         }
       ]
     },
@@ -20868,10 +21549,10 @@
         "shopName": "ぱーそなるたのめーる",
         "shopCode": "p-tano",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qpdqo.bqr6ud63.g00qpdqo.bqr6vf18/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fp-tano%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 214,
-        "reviewAverage": 4.67,
+        "reviewCount": 217,
+        "reviewAverage": 4.66,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/p-tano/cabinet/shohin600_06/666-4565.jpg?_ex=400x400",
-        "rank": 20,
+        "rank": 10,
         "pointRate": 1,
         "genreId": "112779",
         "availability": 1,
@@ -20906,6 +21587,11 @@
           "date": "2026-10-15",
           "price": 5379,
           "rank": 20
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5379,
+          "rank": 10
         }
       ]
     },
@@ -21512,17 +22198,17 @@
     "pierrot:10014126": {
       "item": {
         "code": "pierrot:10014126",
-        "name": "【15日23:59まで20％OFFクーポン】【予約】選べるネックプレミアムカシミヤタッチニット ☆ ニット もっちり セーター レディース カシミヤタッチ カシミヤ Vネック 長袖 きれいめ オフィス 【Pierrot】ピエロ 送料無料【10月中旬頃より順次発送】",
+        "name": "【MAX1,000円OFFクーポン】【1,990円★クーポンで1枚あたり！マラソン限定】選べるネックプレミアムカシミヤタッチニット ☆ ニット もっちり セーター レディース カシミヤタッチ カシミヤ Vネック 長袖 きれいめ オフィス 【Pierrot】ピエロ 送料無料",
         "price": 2290,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q501o.bqr6ud10.g00q501o.bqr6vf5d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpierrot%2Fb2003-013425%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "Pierrot【ピエロ】",
         "shopCode": "pierrot",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q501o.bqr6ud10.g00q501o.bqr6vf5d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fpierrot%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpierrot%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3186,
+        "reviewCount": 3218,
         "reviewAverage": 4.32,
-        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pierrot/cabinet/img222/b2003-013425_1r.jpg?_ex=400x400",
-        "rank": 14,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pierrot/cabinet/1024_sale/imgrc0089194758.jpg?_ex=400x400",
+        "rank": 6,
         "pointRate": 1,
         "genreId": "566028",
         "availability": 1,
@@ -21541,23 +22227,28 @@
           "date": "2026-10-16",
           "price": 2290,
           "rank": 14
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2290,
+          "rank": 6
         }
       ]
     },
     "pierrot:10014231": {
       "item": {
         "code": "pierrot:10014231",
-        "name": "【10/20(火)限定クーポン！】選べるネックテレコリブカットソー ☆ レディース ファッション カットソー トップス 長袖 リブ インナー オフィスカジュアル きれいめ 通勤 ベーシック ロンT 透けない【Pierrot】送料無料 ≪当日発送≫",
+        "name": "【MAX1,000円OFFクーポン】選べるネックテレコリブカットソー ☆ レディース ファッション カットソー トップス 長袖 リブ インナー オフィスカジュアル きれいめ 通勤 ベーシック ロンT 透けない【Pierrot】送料無料 ≪当日発送≫",
         "price": 1990,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00q501o.bqr6ud10.g00q501o.bqr6vf5d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpierrot%2Fb2004-011442%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "Pierrot【ピエロ】",
         "shopCode": "pierrot",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q501o.bqr6ud10.g00q501o.bqr6vf5d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fpierrot%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpierrot%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 2278,
+        "reviewCount": 2292,
         "reviewAverage": 4.33,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pierrot/cabinet/img223/b2004-011442_1r.jpg?_ex=400x400",
-        "rank": 19,
+        "rank": 9,
         "pointRate": 1,
         "genreId": "303656",
         "availability": 1,
@@ -21576,6 +22267,11 @@
           "date": "2026-10-21",
           "price": 1990,
           "rank": 19
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1990,
+          "rank": 9
         }
       ]
     },
@@ -21924,10 +22620,10 @@
         "shopName": "アットレンズ",
         "shopCode": "pricon",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvpko.bqr6ued2.g00qvpko.bqr6vb9e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fpricon%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpricon%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 8175,
+        "reviewCount": 8177,
         "reviewAverage": 4.66,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pricon/cabinet/coupon/jj_mo90_02_600.jpg?_ex=400x400",
-        "rank": 16,
+        "rank": 5,
         "pointRate": 1,
         "genreId": "563999",
         "availability": 1,
@@ -22027,6 +22723,11 @@
           "date": "2026-10-25",
           "price": 13530,
           "rank": 16
+        },
+        {
+          "date": "2026-10-26",
+          "price": 13530,
+          "rank": 5
         }
       ]
     },
@@ -22070,10 +22771,10 @@
         "shopName": "アットレンズ",
         "shopCode": "pricon",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvpko.bqr6ued2.g00qvpko.bqr6vb9e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fpricon%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpricon%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 846,
+        "reviewCount": 849,
         "reviewAverage": 4.76,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pricon/cabinet/coupon/jj_oa90_02_1000.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 3,
         "pointRate": 1,
         "genreId": "563999",
         "availability": 1,
@@ -22157,6 +22858,11 @@
           "date": "2026-10-25",
           "price": 14780,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 14780,
+          "rank": 3
         }
       ]
     },
@@ -22483,7 +23189,7 @@
     "quads:10000095": {
       "item": {
         "code": "quads:10000095",
-        "name": "【QUADS公式】[12月中旬~発送] スチーム加湿器 GLASS グラス ガラスポッド式 大容量 2.6L 上部給水 最大17畳 最大加湿650ml/h 抗菌 LEDライト 間接照明 2段階調整 クワッズ公式【メーカー保証付き】",
+        "name": "【QUADS公式】[12月下旬発送] スチーム加湿器 GLASS グラス ガラスポッド式 大容量 2.6L 上部給水 最大17畳 最大加湿650ml/h 抗菌 LEDライト 間接照明 2段階調整 クワッズ公式【メーカー保証付き】",
         "price": 19800,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugo6o.bqr6uf8f.g00ugo6o.bqr6vb9d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fquads%2Fqs549%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
@@ -22493,7 +23199,7 @@
         "reviewCount": 500,
         "reviewAverage": 4.56,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/quads/cabinet/26aw/top_tmb/qs649_top_tmb_2.jpg?_ex=400x400",
-        "rank": 1,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "204549",
         "availability": 1,
@@ -22548,6 +23254,11 @@
           "date": "2026-10-25",
           "price": 19800,
           "rank": 1
+        },
+        {
+          "date": "2026-10-26",
+          "price": 19800,
+          "rank": 4
         }
       ]
     },
@@ -22591,10 +23302,10 @@
         "shopName": "クイーンアイズ楽天市場店",
         "shopCode": "queeneyes",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rcj9o.bqr6ua25.g00rcj9o.bqr6ve80/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fqueeneyes%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fqueeneyes%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 40198,
+        "reviewCount": 40200,
         "reviewAverage": 4.37,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/queeneyes/cabinet/10603169/11380192/evernatural-i.jpg?_ex=400x400",
-        "rank": 10,
+        "rank": 16,
         "pointRate": 1,
         "genreId": "408099",
         "availability": 1,
@@ -22634,6 +23345,11 @@
           "date": "2026-10-25",
           "price": 2598,
           "rank": 10
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2598,
+          "rank": 16
         }
       ]
     },
@@ -22715,7 +23431,7 @@
         "reviewCount": 16,
         "reviewAverage": 4.5,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/r-kojima/cabinet/n0000001212/4548736161429_1.jpg?_ex=400x400",
-        "rank": 20,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "502835",
         "availability": 1,
@@ -22729,6 +23445,11 @@
           "date": "2026-10-25",
           "price": 7794,
           "rank": 20
+        },
+        {
+          "date": "2026-10-26",
+          "price": 7794,
+          "rank": 4
         }
       ]
     },
@@ -23002,10 +23723,10 @@
         "shopName": "ラディアンヌ　楽天市場店",
         "shopCode": "radianne",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rzxto.bqr6u33b.g00rzxto.bqr6v8ee/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fradianne%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fradianne%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 9427,
+        "reviewCount": 9439,
         "reviewAverage": 4.16,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/radianne/cabinet/mg2/cm00026.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 11,
         "pointRate": 1,
         "genreId": "566018",
         "availability": 1,
@@ -23074,6 +23795,11 @@
           "date": "2026-10-25",
           "price": 1500,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1500,
+          "rank": 11
         }
       ]
     },
@@ -23598,10 +24324,10 @@
         "shopName": "楽天オリジナル",
         "shopCode": "rakutenoriginal-daily",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uqzro.bqr6ue94.g00uqzro.bqr6v58a/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Frakutenoriginal-daily%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenoriginal-daily%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 2357,
+        "reviewCount": 2362,
         "reviewAverage": 4.6,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenoriginal-daily/cabinet/item/water/ro-b-002_2610_00.jpg?_ex=400x400",
-        "rank": 10,
+        "rank": 19,
         "pointRate": 1,
         "genreId": "506536",
         "availability": 1,
@@ -23711,6 +24437,11 @@
           "date": "2026-10-25",
           "price": 1450,
           "rank": 10
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1450,
+          "rank": 19
         }
       ]
     },
@@ -24122,17 +24853,17 @@
     "red-jpn:10000027": {
       "item": {
         "code": "red-jpn:10000027",
-        "name": "【10/25(日)4時間限定！エントリーでP10倍】【大泉洋さんCM公開中】リカバリーウェア ReD ぐっすりパジャマ 上下セット 男女兼用 メンズ レディース 長袖プルオーバー 冬 血行促進 疲労回復 リカバリーパジャマ 誕生日 クリスマス プレゼント ギフト 一般医療機器",
+        "name": "【大泉洋さんCM公開中】リカバリーウェア ReD ぐっすりパジャマ 上下セット 男女兼用 メンズ レディース 長袖プルオーバー 冬 血行促進 疲労回復 リカバリーパジャマ 誕生日 クリスマス プレゼント ギフト 一般医療機器",
         "price": 7700,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00upg4o.bqr6ub2a.g00upg4o.bqr6v681/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fred-jpn%2F1718520101%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "ReD公式オンラインストア",
         "shopCode": "red-jpn",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00upg4o.bqr6ub2a.g00upg4o.bqr6v681/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fred-jpn%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fred-jpn%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3953,
+        "reviewCount": 3988,
         "reviewAverage": 4.51,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/red-jpn/cabinet/item/thumb/260926/1718520101.jpg?_ex=400x400",
-        "rank": 3,
+        "rank": 8,
         "pointRate": 1,
         "genreId": "510859",
         "availability": 1,
@@ -24171,6 +24902,11 @@
           "date": "2026-10-25",
           "price": 7700,
           "rank": 3
+        },
+        {
+          "date": "2026-10-26",
+          "price": 7700,
+          "rank": 8
         }
       ]
     },
@@ -24184,7 +24920,7 @@
         "shopName": "RENFRO",
         "shopCode": "renfrojapan",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0fco.bqr6uf06.g00u0fco.bqr6vd1d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Frenfrojapan%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenfrojapan%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 13729,
+        "reviewCount": 13733,
         "reviewAverage": 4.5,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/renfrojapan/cabinet/08258504/08419654/2026/hkclb97ec_main.jpg?_ex=400x400",
         "rank": 5,
@@ -24211,23 +24947,28 @@
           "date": "2026-10-25",
           "price": 1320,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1320,
+          "rank": 5
         }
       ]
     },
     "renfrojapan:10000244": {
       "item": {
         "code": "renfrojapan:10000244",
-        "name": "【最大15%OFFクーポン！10/25】【3足セット】履くホカロン 冷えとり 靴下 レディース ミニクルー ソックス パイル リブ 刺繍 21.5-24.5cm あったか靴下 くつした 保温 ルームソックス 冬 防寒 冷え 冷え取り 暖かい ぽかぽか あったか靴下 妊婦プレゼント 送料無料",
-        "price": 1146,
+        "name": "【最大15%OFFクーポン！10/27】【3足セット】履くホカロン 冷えとり 靴下 レディース ミニクルー ソックス パイル リブ 刺繍 21.5-24.5cm あったか靴下 くつした 保温 ルームソックス 冬 防寒 冷え 冷え取り 暖かい ぽかぽか あったか靴下 妊婦プレゼント 送料無料",
+        "price": 1692,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u0fco.bqr6uf06.g00u0fco.bqr6vd1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenfrojapan%2Fhkcld53r5%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "RENFRO",
         "shopCode": "renfrojapan",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0fco.bqr6uf06.g00u0fco.bqr6vd1d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Frenfrojapan%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenfrojapan%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3269,
+        "reviewCount": 3270,
         "reviewAverage": 4.59,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/renfrojapan/cabinet/08258504/hkcld53r5/2026/hkcld53r5_2026main.jpg?_ex=400x400",
-        "rank": 1,
+        "rank": 13,
         "pointRate": 1,
         "genreId": "403725",
         "availability": 1,
@@ -24241,6 +24982,11 @@
           "date": "2026-10-25",
           "price": 1146,
           "rank": 1
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1692,
+          "rank": 13
         }
       ]
     },
@@ -24280,6 +25026,36 @@
         {
           "date": "2026-10-25",
           "price": 1683,
+          "rank": 6
+        }
+      ]
+    },
+    "renfrojapan:10000605": {
+      "item": {
+        "code": "renfrojapan:10000605",
+        "name": "【最大15%OFFクーポン！10/27】着るホカロン 腹巻レギンス レディース 吸湿発熱 あったか 微起毛 綿 コットン S M L LL 3L リブ レギンス インナー あたため 暖かい はらまき 冷え取り 冷え対策 ルームウエア 秋 冬 肌着 産後 妊婦 マタニティ 保温 温活 腹巻きパ",
+        "price": 1980,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u0fco.bqr6uf06.g00u0fco.bqr6vd1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenfrojapan%2Fhkl52022%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "RENFRO",
+        "shopCode": "renfrojapan",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0fco.bqr6uf06.g00u0fco.bqr6vd1d/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Frenfrojapan%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenfrojapan%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 244,
+        "reviewAverage": 4.48,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/renfrojapan/cabinet/08258504/hkl52022/2026/hkl52022_main.jpg?_ex=400x400",
+        "rank": 6,
+        "pointRate": 1,
+        "genreId": "403933",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "インナー・下着・ナイトウェア"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 1980,
           "rank": 6
         }
       ]
@@ -24490,10 +25266,10 @@
         "shopName": "Famy 公式ストア",
         "shopCode": "ryouhin-monogatari",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s5lzo.bqr6ud5f.g00s5lzo.bqr6va08/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fryouhin-monogatari%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fryouhin-monogatari%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 14977,
+        "reviewCount": 14980,
         "reviewAverage": 4.56,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ryouhin-monogatari/cabinet/sale/salethumb/petsheets-s_sale.jpg?_ex=400x400",
-        "rank": 4,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "409755",
         "availability": 1,
@@ -24547,6 +25323,11 @@
           "date": "2026-10-25",
           "price": 3980,
           "rank": 4
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3980,
+          "rank": 2
         }
       ]
     },
@@ -24723,17 +25504,17 @@
     "sanchya:10046611": {
       "item": {
         "code": "sanchya:10046611",
-        "name": "【最大32%OFFセール】【ランキング40週連続1位！胸を小さく見せるブラ】累計140万枚突破！ 小さく見せるブラ ボリュームダウン ブラジャー 大きい胸 胸のボリュームをおさえるブラ 補正下着 着痩せブラ ルルスマートブラ",
+        "name": "【最大32%OFFセール】【ランキング40週連続1位！胸を小さく見せるブラ】累計160万枚突破！ 小さく見せるブラ ボリュームダウン ブラジャー 大きい胸 胸のボリュームをおさえるブラ 補正下着 着痩せブラ ルルスマートブラ",
         "price": 3199,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00psauo.bqr6u185.g00psauo.bqr6v391/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsanchya%2Fb2200%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "三軒茶屋通信インナーウエア三恵",
         "shopCode": "sanchya",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00psauo.bqr6u185.g00psauo.bqr6v391/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fsanchya%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsanchya%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 9650,
+        "reviewCount": 9661,
         "reviewAverage": 4.45,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sanchya/cabinet/b2200-timesale.jpg?_ex=400x400",
-        "rank": 26,
+        "rank": 16,
         "pointRate": 1,
         "genreId": "110854",
         "availability": 1,
@@ -24762,6 +25543,11 @@
           "date": "2026-10-10",
           "price": 3199,
           "rank": 26
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3199,
+          "rank": 16
         }
       ]
     },
@@ -25177,10 +25963,10 @@
         "shopName": "サプリ専門SHOP シードコムス",
         "shopCode": "seedcoms",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r8h1o.bqr6ubd0.g00r8h1o.bqr6v36f/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fseedcoms%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fseedcoms%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 7907,
+        "reviewCount": 7910,
         "reviewAverage": 4.51,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/seedcoms/cabinet/images/thum/bg/equ_1m_20_bg.jpg?_ex=400x400",
-        "rank": 3,
+        "rank": 9,
         "pointRate": 1,
         "genreId": "567631",
         "availability": 1,
@@ -25245,23 +26031,28 @@
           "date": "2026-10-25",
           "price": 2384,
           "rank": 3
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2384,
+          "rank": 9
         }
       ]
     },
     "sevenlife-hoshioka:10000674": {
       "item": {
         "code": "sevenlife-hoshioka:10000674",
-        "name": "【枚数限定最大30%OFF】 クリスマスツリー 150cm 180cm 120cm 210cm 240cm 90cm おしゃれ リアル 高級 北欧 スリム オーナメント LED 飾り なし キャスター付き クリスマス ツリー ドイツトウヒ ツリー ヌードツリー ヨーロッパトウヒツリー まるで本物 組立簡単 プレゼント",
+        "name": "【枚数限定最大40%OFF】 クリスマスツリー 150cm 180cm 120cm 210cm 240cm 90cm おしゃれ リアル 北欧 スリム 足元隠し キャスター付き オーナメント LED 飾り なし クリスマス ツリー 高級 ヌードツリー ヨーロッパトウヒツリー ドイツトウヒ ツリー 組立簡単 プレゼント",
         "price": 4800,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tkj6o.bqr6u9ec.g00tkj6o.bqr6va9e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsevenlife-hoshioka%2Fzakka-081%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "7Life",
         "shopCode": "sevenlife-hoshioka",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tkj6o.bqr6u9ec.g00tkj6o.bqr6va9e/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fsevenlife-hoshioka%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsevenlife-hoshioka%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 973,
+        "reviewCount": 1004,
         "reviewAverage": 4.65,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sevenlife-hoshioka/cabinet/13795188/imgrc0136399178.jpg?_ex=400x400",
-        "rank": 10,
+        "rank": 3,
         "pointRate": 1,
         "genreId": "213797",
         "availability": 1,
@@ -25275,6 +26066,11 @@
           "date": "2026-10-15",
           "price": 4800,
           "rank": 10
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4800,
+          "rank": 3
         }
       ]
     },
@@ -25482,7 +26278,7 @@
         "reviewCount": 3819,
         "reviewAverage": 4.51,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shimin2/cabinet/shohin_otsuka/10eqll/imgrc0122121379.jpg?_ex=400x400",
-        "rank": 16,
+        "rank": 10,
         "pointRate": 1,
         "genreId": "567631",
         "availability": 1,
@@ -25546,6 +26342,11 @@
           "date": "2026-10-25",
           "price": 3848,
           "rank": 16
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3848,
+          "rank": 10
         }
       ]
     },
@@ -25559,10 +26360,10 @@
         "shopName": "市民薬局　楽天市場店",
         "shopCode": "shimin2",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s42so.bqr6u238.g00s42so.bqr6v0bb/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fshimin2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshimin2%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 6785,
+        "reviewCount": 6788,
         "reviewAverage": 4.69,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shimin2/cabinet/shohin_otsuka/10eqll/imgrc0122121391.jpg?_ex=400x400",
-        "rank": 1,
+        "rank": 2,
         "pointRate": 2,
         "genreId": "567631",
         "availability": 1,
@@ -25632,6 +26433,11 @@
           "date": "2026-10-25",
           "price": 11129,
           "rank": 1
+        },
+        {
+          "date": "2026-10-26",
+          "price": 11129,
+          "rank": 2
         }
       ]
     },
@@ -25980,6 +26786,36 @@
         }
       ]
     },
+    "shojiki-official:10000000": {
+      "item": {
+        "code": "shojiki-official:10000000",
+        "name": "高評価★4.55【最高クラスの吸引力】SHOJIKI®正規品【強力吸引x1.8kgの軽量性x自走式】 自立式 コンパクト収納 【急速充電2.5時間x着脱式】 コードレス掃除機 掃除機 軽量 【ダブルサイクロンx吸引持続力99%】 静音 高耐久【お試し返品可能】SH-J001",
+        "price": 19800,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00ut1no.bqr6udec.g00ut1no.bqr6v312/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshojiki-official%2Fsh-j001%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "掃除機専門店【公式】SHOJIKI",
+        "shopCode": "shojiki-official",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ut1no.bqr6udec.g00ut1no.bqr6v312/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fshojiki-official%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshojiki-official%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 1885,
+        "reviewAverage": 4.55,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shojiki-official/cabinet/sh-j001/vacuum_cleaner/main/thumnail_black2.jpg?_ex=400x400",
+        "rank": 20,
+        "pointRate": 1,
+        "genreId": "565105",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "家電"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 19800,
+          "rank": 20
+        }
+      ]
+    },
     "shopworld:10138706": {
       "item": {
         "code": "shopworld:10138706",
@@ -26025,10 +26861,10 @@
         "shopName": "シュウ ウエムラ 公式ショップ",
         "shopCode": "shuuemura",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tl4no.bqr6uf21.g00tl4no.bqr6v68a/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fshuuemura%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshuuemura%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 35700,
+        "reviewCount": 35727,
         "reviewAverage": 4.84,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/13204797/13525001/new.jpg?_ex=400x400",
-        "rank": 16,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "405061",
         "availability": 1,
@@ -26093,6 +26929,11 @@
           "date": "2026-10-25",
           "price": 13200,
           "rank": 16
+        },
+        {
+          "date": "2026-10-26",
+          "price": 13200,
+          "rank": 2
         }
       ]
     },
@@ -26179,17 +27020,17 @@
     "smartphonecase:10001722": {
       "item": {
         "code": "smartphonecase:10001722",
-        "name": "【2枚目半額・3枚目99％OFF】 保護フィルム 覗き防止 ガラスフィルム iPhone17 iPhone17e iPhone iPhone16 iPhone16e iPhone18pro iPhoneduo iPhone18ProMax iPhone17Pro 15 SE 13 12 14 スマホ フィルム 除き見防止フィルム ブルーライトカット",
-        "price": 1350,
+        "name": "【マラソン100円OFF】 【2枚目半額・3枚目99％OFF】 保護フィルム 覗き防止 ガラスフィルム iPhone17 iPhone17e iPhone iPhone16 iPhone16e iPhone18pro iPhoneduo iPhone18ProMax iPhone17Pro 15 SE 13 12 14 スマホ フィルム 除き見防止フィルム ブルーライトカット",
+        "price": 1250,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00tcjgo.bqr6u6ef.g00tcjgo.bqr6v2f9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartphonecase%2Fbb-film%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "スマホケース屋さん　楽天市場店",
         "shopCode": "smartphonecase",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tcjgo.bqr6u6ef.g00tcjgo.bqr6v2f9/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fsmartphonecase%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmartphonecase%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 22722,
-        "reviewAverage": 4.41,
+        "reviewCount": 22805,
+        "reviewAverage": 4.42,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/smartphonecase/cabinet/bb-film_360_01.jpg?_ex=400x400",
-        "rank": 12,
+        "rank": 5,
         "pointRate": 1,
         "genreId": "560278",
         "availability": 1,
@@ -26238,6 +27079,11 @@
           "date": "2026-10-21",
           "price": 1350,
           "rank": 12
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1250,
+          "rank": 5
         }
       ]
     },
@@ -27302,7 +28148,7 @@
       "item": {
         "code": "soukaidrink:10008511",
         "name": "アサヒ スタイルフリー 〈生〉 缶(500ml*48本セット)【アサヒ スタイルフリー】[アサヒビール/発泡酒/スタイルフリー]",
-        "price": 11000,
+        "price": 11458,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00rzxdo.bqr6uee3.g00rzxdo.bqr6v203/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F94335%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "楽天24 ドリンク館",
@@ -27311,7 +28157,7 @@
         "reviewCount": 268,
         "reviewAverage": 4.57,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/soukaidrink/cabinet/335/94335.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 5,
         "pointRate": 1,
         "genreId": "110632",
         "availability": 1,
@@ -27360,6 +28206,11 @@
           "date": "2026-10-25",
           "price": 11000,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 11458,
+          "rank": 5
         }
       ]
     },
@@ -28753,10 +29604,10 @@
         "shopName": "すずや恵比寿堂",
         "shopCode": "suzuyaebisudo",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tx9ao.bqr6u106.g00tx9ao.bqr6v4f4/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fsuzuyaebisudo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuzuyaebisudo%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3209,
+        "reviewCount": 3213,
         "reviewAverage": 4.41,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/suzuyaebisudo/cabinet/product/item03/lindor26-assort_01v5.jpg?_ex=400x400",
-        "rank": 13,
+        "rank": 8,
         "pointRate": 1,
         "genreId": "201146",
         "availability": 1,
@@ -28805,6 +29656,11 @@
           "date": "2026-10-25",
           "price": 2160,
           "rank": 13
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2160,
+          "rank": 8
         }
       ]
     },
@@ -28916,17 +29772,17 @@
     "sweet-pet:10000152": {
       "item": {
         "code": "sweet-pet:10000152",
-        "name": "■生活応援キャンペーン実施中■ロイヤルカナン SHN マキシ パピー 大型犬 成長後期の子犬用 生後15ヶ月齢まで 15kg (犬・ドッグ)[正規品]",
-        "price": 16200,
+        "name": "■最大ポイント10倍【10/24〜要エントリー】■生活応援キャンペーン実施中■ロイヤルカナン SHN マキシ パピー 大型犬 成長後期の子犬用 生後15ヶ月齢まで 15kg (犬・ドッグ)[正規品]",
+        "price": 16250,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00s21jo.bqr6u7ee.g00s21jo.bqr6v001/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-pet%2F77450515%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "スイートペット",
         "shopCode": "sweet-pet",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s21jo.bqr6u7ee.g00s21jo.bqr6v001/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fsweet-pet%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsweet-pet%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 257,
-        "reviewAverage": 4.82,
+        "reviewCount": 260,
+        "reviewAverage": 4.81,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sweet-pet/cabinet/royalcanin/77450515.jpg?_ex=400x400",
-        "rank": 19,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "565715",
         "availability": 1,
@@ -28940,6 +29796,11 @@
           "date": "2026-09-30",
           "price": 16200,
           "rank": 19
+        },
+        {
+          "date": "2026-10-26",
+          "price": 16250,
+          "rank": 4
         }
       ]
     },
@@ -29121,17 +29982,17 @@
     "t-interior:10000113": {
       "item": {
         "code": "t-interior:10000113",
-        "name": "[期間限定]10%OFFクーポン10/16 0時～ 【ZIP!キテルネで紹介されました！】 毛布 NERUS 【正規品】 ふわとろ毛布 もこもこ毛布 ブランケット モコモコ とろとろ ふわふわ 毛布 シングル セミダブル ダブル ハーフ ふわもこ ポコポコ ひざ掛け 厚手 秋冬 Branchpoint",
+        "name": "[期間限定]5%OFFクーポン10/24 20時～ 【ZIP!キテルネで紹介されました！】 毛布 NERUS 【正規品】 ふわとろ毛布 もこもこ毛布 ブランケット モコモコ とろとろ ふわふわ 毛布 シングル セミダブル ダブル ハーフ ふわもこ ポコポコ ひざ掛け 厚手 秋冬 Branchpoint",
         "price": 4980,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.bqr6u698.g00u9h5o.bqr6v942/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fhtc18%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "Branchpoint ブランチポイント",
         "shopCode": "t-interior",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.bqr6u698.g00u9h5o.bqr6v942/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Ft-interior%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ft-interior%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3244,
+        "reviewCount": 3265,
         "reviewAverage": 4.63,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/t-interior/cabinet/item/usual/htc18_a.jpg?_ex=400x400",
-        "rank": 20,
+        "rank": 2,
         "pointRate": 1,
         "genreId": "205611",
         "availability": 1,
@@ -29150,23 +30011,28 @@
           "date": "2026-10-17",
           "price": 4980,
           "rank": 20
+        },
+        {
+          "date": "2026-10-26",
+          "price": 4980,
+          "rank": 2
         }
       ]
     },
     "t-interior:10000256": {
       "item": {
         "code": "t-interior:10000256",
-        "name": "[4時間限定]15%OFFクーポン10/25 20時～ NERUS ふわとろ毛布 Air AirPremium 【正規品】 毛布 ブランケット もこもこ毛布 モコモコ とろとろ ふわふわ シングル セミダブル ダブル ハーフ ふわもこ ふわとろ ポコポコ ひざ掛け 6層 厚手 秋冬 Branchpoint",
+        "name": "[マラソン]10%OFFクーポン10/24 20時～ NERUS ふわとろ毛布 Air AirPremium 【正規品】 毛布 ブランケット もこもこ毛布 モコモコ とろとろ ふわふわ シングル セミダブル ダブル ハーフ ふわもこ ふわとろ ポコポコ ひざ掛け 6層 厚手 秋冬 Branchpoint",
         "price": 2980,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.bqr6u698.g00u9h5o.bqr6v942/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fhtc50%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "Branchpoint ブランチポイント",
         "shopCode": "t-interior",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.bqr6u698.g00u9h5o.bqr6v942/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Ft-interior%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ft-interior%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3932,
+        "reviewCount": 3951,
         "reviewAverage": 4.73,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/t-interior/cabinet/item/usual/htc50_a.jpg?_ex=400x400",
-        "rank": 8,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "205611",
         "availability": 1,
@@ -29236,6 +30102,11 @@
           "date": "2026-10-25",
           "price": 2980,
           "rank": 8
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2980,
+          "rank": 4
         }
       ]
     },
@@ -29506,6 +30377,36 @@
           "date": "2026-10-19",
           "price": 7970,
           "rank": 1
+        }
+      ]
+    },
+    "tandc2:10000037": {
+      "item": {
+        "code": "tandc2:10000037",
+        "name": "【ランキング1位！Android TV搭載・270°回転】プロジェクター 家庭用 16000LM 1080P Wi-Fi6 4K対応 プロジェクター 小型 天井投影 自動台形補正 Bluetooth5.3 スピーカー内蔵 ホームプロジェクター スマホ/ノートパソコン/DVD/Switch/などに対応",
+        "price": 9960,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00ulw0o.bqr6u165.g00ulw0o.bqr6v2eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftandc2%2Fpj530%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "isAffiliate": true,
+        "shopName": "Vaicol 楽天市場店",
+        "shopCode": "tandc2",
+        "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ulw0o.bqr6u165.g00ulw0o.bqr6v2eb/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Ftandc2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftandc2%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
+        "reviewCount": 2448,
+        "reviewAverage": 4.55,
+        "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tandc2/cabinet/pj530/pj530_n1.jpg?_ex=400x400",
+        "rank": 6,
+        "pointRate": 1,
+        "genreId": "567843",
+        "availability": 1,
+        "postageFlag": 0
+      },
+      "genres": [
+        "TV・オーディオ・カメラ"
+      ],
+      "points": [
+        {
+          "date": "2026-10-26",
+          "price": 9960,
+          "rank": 6
         }
       ]
     },
@@ -30472,7 +31373,7 @@
         "reviewCount": 72,
         "reviewAverage": 4.36,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tireshop4u/cabinet/06001604/18.jpg?_ex=400x400",
-        "rank": 15,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "553290",
         "availability": 1,
@@ -30486,6 +31387,11 @@
           "date": "2026-10-25",
           "price": 2860,
           "rank": 15
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2860,
+          "rank": 4
         }
       ]
     },
@@ -30749,7 +31655,7 @@
         "shopName": "タオル直販店 ヒオリエ／日織恵",
         "shopCode": "toucher-home",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qcmko.bqr6u24b.g00qcmko.bqr6vd87/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Ftoucher-home%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftoucher-home%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 118024,
+        "reviewCount": 118037,
         "reviewAverage": 4.49,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/toucher-home/cabinet/image02/hslft_01scx.jpg?_ex=400x400",
         "rank": 1,
@@ -30769,6 +31675,11 @@
         },
         {
           "date": "2026-10-25",
+          "price": 890,
+          "rank": 1
+        },
+        {
+          "date": "2026-10-26",
           "price": 890,
           "rank": 1
         }
@@ -31533,7 +32444,7 @@
         "reviewCount": 362,
         "reviewAverage": 4.67,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/uriurishop/cabinet/2/4902370553024.jpg?_ex=400x400",
-        "rank": 6,
+        "rank": 3,
         "pointRate": 1,
         "genreId": "568772",
         "availability": 1,
@@ -31587,6 +32498,11 @@
           "date": "2026-10-25",
           "price": 58290,
           "rank": 6
+        },
+        {
+          "date": "2026-10-26",
+          "price": 58290,
+          "rank": 3
         }
       ]
     },
@@ -31770,10 +32686,10 @@
         "shopName": "電子タバコ「ベプログショップ」",
         "shopCode": "vapecollection",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s5jso.bqr6ubaf.g00s5jso.bqr6v761/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fvapecollection%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvapecollection%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3449,
+        "reviewCount": 3450,
         "reviewAverage": 4.47,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vapecollection/cabinet/model3/sq/model3_long_1.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 4,
         "pointRate": 1,
         "genreId": "555002",
         "availability": 1,
@@ -31812,6 +32728,11 @@
           "date": "2026-10-25",
           "price": 3480,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3480,
+          "rank": 4
         }
       ]
     },
@@ -31855,10 +32776,10 @@
         "shopName": "ベリフィスト 楽天市場店",
         "shopCode": "verifyst",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uo7mo.bqr6u333.g00uo7mo.bqr6v2ed/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fverifyst%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fverifyst%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 241,
-        "reviewAverage": 4.11,
+        "reviewCount": 242,
+        "reviewAverage": 4.12,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/verifyst/cabinet/30/v00130_01c.jpg?_ex=400x400",
-        "rank": 9,
+        "rank": 12,
         "pointRate": 1,
         "genreId": "567617",
         "availability": 1,
@@ -31917,6 +32838,11 @@
           "date": "2026-10-25",
           "price": 12053,
           "rank": 9
+        },
+        {
+          "date": "2026-10-26",
+          "price": 12053,
+          "rank": 12
         }
       ]
     },
@@ -31973,7 +32899,7 @@
         "reviewCount": 205,
         "reviewAverage": 4.6,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vtcosmetic-official/cabinet/soothingmask_set/700_36_2_pom2.jpg?_ex=400x400",
-        "rank": 13,
+        "rank": 6,
         "pointRate": 2,
         "genreId": "503020",
         "availability": 1,
@@ -31987,6 +32913,11 @@
           "date": "2026-10-25",
           "price": 3400,
           "rank": 13
+        },
+        {
+          "date": "2026-10-26",
+          "price": 3400,
+          "rank": 6
         }
       ]
     },
@@ -32211,10 +33142,10 @@
         "shopName": "コンタクト通販　レンズアップル",
         "shopCode": "wavecontactlenses",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tnelo.bqr6ufa8.g00tnelo.bqr6vcd3/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fwavecontactlenses%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwavecontactlenses%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 3688,
+        "reviewCount": 3690,
         "reviewAverage": 4.85,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/wavecontactlenses/cabinet/product/contactcp3/sd1dpup96-2.jpg?_ex=400x400",
-        "rank": 12,
+        "rank": 14,
         "pointRate": 1,
         "genreId": "563999",
         "availability": 1,
@@ -32379,6 +33310,11 @@
           "date": "2026-10-25",
           "price": 8970,
           "rank": 12
+        },
+        {
+          "date": "2026-10-26",
+          "price": 8970,
+          "rank": 14
         }
       ]
     },
@@ -32800,7 +33736,7 @@
         "reviewCount": 1219,
         "reviewAverage": 4.68,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/wwpc/cabinet/571/3182550775571.jpg?_ex=400x400",
-        "rank": 19,
+        "rank": 17,
         "pointRate": 1,
         "genreId": "404149",
         "availability": 1,
@@ -32874,6 +33810,11 @@
           "date": "2026-10-25",
           "price": 5500,
           "rank": 19
+        },
+        {
+          "date": "2026-10-26",
+          "price": 5500,
+          "rank": 17
         }
       ]
     },
@@ -33036,7 +33977,7 @@
       "item": {
         "code": "wwpc:10071809",
         "name": "ロイヤルカナン 犬用 消化器サポート 低脂肪 小型犬用S(3kg)【ロイヤルカナン療法食 Dライン】",
-        "price": 9842,
+        "price": 9843,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00pt32o.bqr6ud91.g00pt32o.bqr6vea4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwwpc%2F3182550925792%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "楽天24 どうぶつ医療館",
@@ -33045,7 +33986,7 @@
         "reviewCount": 123,
         "reviewAverage": 4.59,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/wwpc/cabinet/792/3182550925792.jpg?_ex=400x400",
-        "rank": 7,
+        "rank": 10,
         "pointRate": 1,
         "genreId": "404094",
         "availability": 1,
@@ -33064,6 +34005,11 @@
           "date": "2026-10-23",
           "price": 9842,
           "rank": 7
+        },
+        {
+          "date": "2026-10-26",
+          "price": 9843,
+          "rank": 10
         }
       ]
     },
@@ -33177,10 +34123,10 @@
         "shopName": "山川食糧オートミール研究所",
         "shopCode": "yama-oatmeal-institute",
         "shopUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uhmzo.bqr6u465.g00uhmzo.bqr6v21b/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Fyama-oatmeal-institute%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyama-oatmeal-institute%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
-        "reviewCount": 6532,
+        "reviewCount": 6533,
         "reviewAverage": 4.48,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yama-oatmeal-institute/cabinet/13044696/imgrc0134554784.jpg?_ex=400x400",
-        "rank": 11,
+        "rank": 8,
         "pointRate": 1,
         "genreId": "201184",
         "availability": 1,
@@ -33310,6 +34256,11 @@
           "date": "2026-10-25",
           "price": 2280,
           "rank": 11
+        },
+        {
+          "date": "2026-10-26",
+          "price": 2280,
+          "rank": 8
         }
       ]
     },
@@ -33522,7 +34473,7 @@
       "item": {
         "code": "yamada-denki:10692997",
         "name": "Nintendo Switch Sports Resort 【Switch2】 BEE-P-AACHA",
-        "price": 6001,
+        "price": 6281,
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00t3jpo.bqr6u553.g00t3jpo.bqr6v36b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F2821699012%2F&rafcid=wsc_i_ra_215d5da5-8164-4138-bc3f-2a5b3edcd200",
         "isAffiliate": true,
         "shopName": "ヤマダ電機　楽天市場店",
@@ -33531,7 +34482,7 @@
         "reviewCount": 0,
         "reviewAverage": 0,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yamada-denki/cabinet/a07000569/2821699012.jpg?_ex=400x400",
-        "rank": 5,
+        "rank": 16,
         "pointRate": 1,
         "genreId": "568774",
         "availability": 1,
@@ -33565,6 +34516,11 @@
           "date": "2026-10-15",
           "price": 6001,
           "rank": 5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 6281,
+          "rank": 16
         }
       ]
     },
@@ -33841,7 +34797,7 @@
         "reviewCount": 2727,
         "reviewAverage": 4.72,
         "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yonekyu/cabinet/events/261014_15thm.jpg?_ex=400x400",
-        "rank": 17,
+        "rank": 6,
         "pointRate": 1,
         "genreId": "101770",
         "availability": 1,
@@ -33855,6 +34811,11 @@
           "date": "2026-10-25",
           "price": 1445,
           "rank": 17
+        },
+        {
+          "date": "2026-10-26",
+          "price": 1445,
+          "rank": 6
         }
       ]
     },
